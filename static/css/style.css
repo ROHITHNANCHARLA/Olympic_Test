@@ -1,0 +1,152 @@
+:root {
+  --g1: #1e90ff;
+  --g2: #ffd700;
+  --g3: #28a745;
+  --g4: #ff2d55;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9fb;
+  margin: 0;
+  color: #111;
+}
+
+/* 🏅 Header */
+header.header {
+  background: linear-gradient(90deg, var(--g1), var(--g2), var(--g3), var(--g4));
+  padding: 14px 0;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+header .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+/* 🔧 FIX: Logo visibility */
+header .logo {
+  height: 64px;                /* increased from 44px */
+  width: auto;
+  object-fit: contain;
+  display: block;
+  margin-right: 10px;
+}
+
+/* Optional: logo + title alignment */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-container h1 {
+  font-size: 1.4rem;
+  color: white;
+  margin: 0;
+}
+
+/* 🧭 Navigation */
+nav.nav a {
+  color: #fff;
+  margin-left: 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Layouts */
+main.container {
+  max-width: 1100px;
+  margin: 18px auto;
+  padding: 0 12px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.06);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  border: 1px solid #e6e6e6;
+  padding: 8px;
+  text-align: left;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.form-actions {
+  grid-column: 1/-1;
+}
+
+.btn {
+  background: linear-gradient(90deg, var(--g1), var(--g3));
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.result {
+  background: #e6ffe9;
+  padding: 12px;
+  border: 1px solid #b6efcf;
+  border-radius: 8px;
+}
+
+/* 🦶 Footer */
+footer.footer {
+  padding: 12px 0;
+  text-align: center;
+  color: #666;
+  margin-top: 18px;
+}
+
+/* 📱 Responsive Fix */
+@media (max-width: 600px) {
+  header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+ header .logo {
+  height: 80px;         /* make it clearly visible */
+  width: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+  nav.nav {
+    margin-top: 4px;
+  }
+}

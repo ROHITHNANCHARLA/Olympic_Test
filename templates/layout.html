@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Olympics Data Analysis Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <img src="/static/img/logo2.svg" class="logo" alt="Olympics Logo">
+    <nav class="nav">
+      <a href="/">Home</a> |
+      <a href="{{ url_for('sql_page') }}">SQL Explorer</a> |
+      <a href="/predict">Predict</a> |
+      <a href="/predictions">Saved</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="container">
+  {% block body %}{% endblock %}
+</main>
+
+
+
+</body>
+</html>

@@ -1,0 +1,2479 @@
+year,country,sport,gender,medal_count
+1976,USA,Cycling,Mixed,1
+1976,USA,Rowing,Men,6
+1976,USA,Weightlifting,Men,1
+1976,USA,Swimming,Mixed,4
+1976,USA,Shooting,Women,4
+1976,Soviet Union,Athletics,Women,3
+1976,Soviet Union,Wrestling,Women,3
+1976,Soviet Union,Weightlifting,Women,5
+1976,China,Shooting,Women,3
+1976,China,Rowing,Women,6
+1976,China,Athletics,Men,3
+1976,China,Fencing,Mixed,4
+1976,Germany,Fencing,Mixed,4
+1976,Germany,Gymnastics,Men,7
+1976,Germany,Rowing,Men,4
+1976,Germany,Swimming,Mixed,8
+1976,Germany,Boxing,Women,9
+1976,Great Britain,Boxing,Mixed,3
+1976,Great Britain,Swimming,Men,2
+1976,Great Britain,Wrestling,Men,2
+1976,France,Wrestling,Mixed,3
+1976,France,Fencing,Men,1
+1976,France,Rowing,Mixed,1
+1976,France,Cycling,Women,1
+1976,Australia,Cycling,Women,2
+1976,Australia,Weightlifting,Women,1
+1976,Australia,Gymnastics,Mixed,1
+1976,Australia,Fencing,Mixed,3
+1976,Japan,Cycling,Men,8
+1976,Japan,Rowing,Mixed,7
+1976,Japan,Athletics,Men,4
+1976,Japan,Swimming,Mixed,6
+1976,Japan,Fencing,Women,7
+1976,Italy,Rowing,Mixed,3
+1976,Italy,Cycling,Men,4
+1976,Italy,Wrestling,Men,5
+1976,Italy,Shooting,Men,7
+1976,Italy,Boxing,Men,2
+1976,Canada,Cycling,Women,1
+1976,Canada,Boxing,Men,1
+1976,Kenya,Swimming,Men,1
+1976,Kenya,Athletics,Women,1
+1976,Kenya,Wrestling,Women,2
+1976,Kenya,Shooting,Mixed,2
+1976,Russia,Boxing,Women,2
+1976,Sweden,Gymnastics,Mixed,3
+1976,Sweden,Weightlifting,Mixed,1
+1976,Sweden,Shooting,Mixed,3
+1976,Sweden,Boxing,Men,4
+1976,Spain,Cycling,Mixed,1
+1976,Spain,Boxing,Men,2
+1976,Spain,Shooting,Men,1
+1976,Spain,Wrestling,Women,3
+1977,USA,Cycling,Mixed,1
+1977,USA,Weightlifting,Men,1
+1977,USA,Athletics,Men,1
+1977,Soviet Union,Boxing,Women,1
+1977,Soviet Union,Athletics,Men,5
+1977,Soviet Union,Fencing,Men,2
+1977,China,Gymnastics,Men,6
+1977,China,Weightlifting,Men,6
+1977,China,Athletics,Men,9
+1977,China,Wrestling,Mixed,7
+1977,China,Fencing,Women,8
+1977,Germany,Rowing,Women,2
+1977,Germany,Gymnastics,Mixed,7
+1977,Germany,Weightlifting,Women,10
+1977,Germany,Fencing,Men,2
+1977,Germany,Athletics,Men,8
+1977,Great Britain,Shooting,Women,4
+1977,Great Britain,Cycling,Women,3
+1977,Great Britain,Swimming,Women,1
+1977,Great Britain,Athletics,Men,1
+1977,France,Fencing,Mixed,1
+1977,France,Athletics,Mixed,2
+1977,France,Boxing,Mixed,2
+1977,France,Weightlifting,Mixed,3
+1977,Australia,Shooting,Women,1
+1977,Australia,Weightlifting,Men,2
+1977,Japan,Gymnastics,Men,3
+1977,Japan,Cycling,Women,1
+1977,Japan,Wrestling,Mixed,1
+1977,Japan,Athletics,Men,4
+1977,Canada,Swimming,Mixed,1
+1977,Canada,Weightlifting,Mixed,2
+1977,Kenya,Boxing,Mixed,3
+1977,Kenya,Gymnastics,Mixed,1
+1977,Kenya,Shooting,Men,2
+1977,Kenya,Cycling,Women,1
+1977,Russia,Cycling,Men,1
+1977,Russia,Weightlifting,Mixed,2
+1977,Russia,Boxing,Men,1
+1977,Netherlands,Wrestling,Mixed,1
+1977,Netherlands,Athletics,Mixed,3
+1977,Netherlands,Rowing,Men,1
+1977,Netherlands,Fencing,Women,1
+1977,Netherlands,Boxing,Mixed,2
+1977,Sweden,Rowing,Women,1
+1977,Sweden,Gymnastics,Men,2
+1977,Sweden,Weightlifting,Mixed,3
+1977,Spain,Boxing,Women,1
+1977,Spain,Swimming,Men,1
+1978,USA,Rowing,Mixed,1
+1978,USA,Swimming,Men,3
+1978,USA,Wrestling,Women,5
+1978,USA,Fencing,Women,6
+1978,Soviet Union,Swimming,Women,2
+1978,Soviet Union,Gymnastics,Mixed,6
+1978,Soviet Union,Cycling,Mixed,1
+1978,Soviet Union,Athletics,Women,5
+1978,Soviet Union,Boxing,Mixed,6
+1978,China,Fencing,Men,4
+1978,China,Athletics,Women,3
+1978,China,Shooting,Women,3
+1978,China,Cycling,Women,6
+1978,Germany,Fencing,Mixed,1
+1978,Germany,Weightlifting,Men,2
+1978,Germany,Rowing,Mixed,1
+1978,Great Britain,Gymnastics,Mixed,3
+1978,Great Britain,Boxing,Men,5
+1978,Great Britain,Rowing,Mixed,1
+1978,Great Britain,Fencing,Women,3
+1978,Great Britain,Wrestling,Women,5
+1978,France,Wrestling,Mixed,1
+1978,France,Swimming,Men,1
+1978,Australia,Swimming,Women,2
+1978,Australia,Weightlifting,Women,3
+1978,Australia,Gymnastics,Men,2
+1978,Australia,Wrestling,Men,3
+1978,Japan,Weightlifting,Men,3
+1978,Japan,Shooting,Men,1
+1978,Italy,Athletics,Men,5
+1978,Italy,Gymnastics,Mixed,6
+1978,Italy,Weightlifting,Mixed,4
+1978,Italy,Cycling,Mixed,2
+1978,Canada,Fencing,Women,2
+1978,Canada,Athletics,Men,3
+1978,Canada,Swimming,Women,1
+1978,Canada,Wrestling,Men,1
+1978,Canada,Boxing,Women,1
+1978,Kenya,Cycling,Men,2
+1978,Russia,Cycling,Men,1
+1978,Russia,Wrestling,Mixed,2
+1978,Russia,Boxing,Mixed,2
+1978,Netherlands,Cycling,Women,4
+1978,Netherlands,Gymnastics,Men,3
+1978,Netherlands,Rowing,Men,2
+1978,Netherlands,Fencing,Women,6
+1978,Sweden,Wrestling,Women,1
+1978,Sweden,Rowing,Men,1
+1978,Spain,Boxing,Women,2
+1978,Spain,Athletics,Mixed,1
+1978,Spain,Gymnastics,Mixed,1
+1978,Spain,Cycling,Men,2
+1979,USA,Boxing,Mixed,4
+1979,USA,Swimming,Men,5
+1979,USA,Gymnastics,Men,4
+1979,USA,Rowing,Men,6
+1979,USA,Shooting,Women,10
+1979,Soviet Union,Cycling,Men,2
+1979,Soviet Union,Wrestling,Mixed,2
+1979,Soviet Union,Athletics,Women,3
+1979,China,Wrestling,Women,8
+1979,China,Fencing,Mixed,10
+1979,China,Weightlifting,Mixed,11
+1979,China,Boxing,Women,11
+1979,Germany,Boxing,Mixed,1
+1979,Germany,Swimming,Women,11
+1979,Germany,Fencing,Mixed,5
+1979,Germany,Athletics,Mixed,5
+1979,Germany,Shooting,Women,9
+1979,Great Britain,Boxing,Mixed,1
+1979,Great Britain,Weightlifting,Women,7
+1979,Great Britain,Athletics,Mixed,5
+1979,Great Britain,Cycling,Women,4
+1979,Great Britain,Fencing,Men,5
+1979,France,Shooting,Mixed,1
+1979,France,Fencing,Mixed,1
+1979,France,Wrestling,Mixed,1
+1979,Australia,Cycling,Women,1
+1979,Australia,Weightlifting,Women,1
+1979,Japan,Shooting,Men,2
+1979,Japan,Cycling,Men,1
+1979,Japan,Weightlifting,Mixed,2
+1979,Japan,Athletics,Men,3
+1979,Japan,Fencing,Women,2
+1979,Italy,Cycling,Women,1
+1979,Italy,Swimming,Women,2
+1979,Italy,Shooting,Mixed,2
+1979,Italy,Wrestling,Women,2
+1979,Canada,Gymnastics,Women,3
+1979,Canada,Cycling,Men,4
+1979,Canada,Boxing,Mixed,4
+1979,Canada,Wrestling,Mixed,2
+1979,Canada,Fencing,Women,3
+1979,Kenya,Boxing,Women,4
+1979,Kenya,Shooting,Mixed,1
+1979,Kenya,Cycling,Mixed,2
+1979,Kenya,Fencing,Mixed,3
+1979,Kenya,Rowing,Women,2
+1979,Russia,Athletics,Mixed,1
+1979,Russia,Boxing,Mixed,2
+1979,Russia,Fencing,Women,1
+1979,Russia,Wrestling,Women,1
+1979,Netherlands,Shooting,Mixed,4
+1979,Netherlands,Swimming,Men,1
+1979,Netherlands,Rowing,Women,4
+1979,Sweden,Fencing,Men,1
+1979,Sweden,Athletics,Mixed,3
+1979,Sweden,Weightlifting,Men,3
+1979,Sweden,Wrestling,Mixed,3
+1979,Sweden,Gymnastics,Men,2
+1979,Spain,Gymnastics,Men,2
+1979,Spain,Swimming,Men,4
+1979,Spain,Athletics,Mixed,4
+1979,Spain,Weightlifting,Women,2
+1979,Spain,Boxing,Men,3
+1980,USA,Fencing,Men,4
+1980,USA,Athletics,Men,4
+1980,USA,Cycling,Women,1
+1980,USA,Rowing,Men,2
+1980,USA,Shooting,Mixed,1
+1980,Soviet Union,Shooting,Men,1
+1980,Soviet Union,Wrestling,Mixed,4
+1980,Soviet Union,Cycling,Men,3
+1980,Soviet Union,Rowing,Women,2
+1980,Soviet Union,Boxing,Mixed,1
+1980,China,Cycling,Men,2
+1980,China,Shooting,Men,3
+1980,China,Gymnastics,Mixed,6
+1980,China,Weightlifting,Women,7
+1980,China,Rowing,Mixed,3
+1980,Germany,Athletics,Men,5
+1980,Germany,Weightlifting,Mixed,4
+1980,Germany,Gymnastics,Women,4
+1980,Germany,Fencing,Mixed,6
+1980,Great Britain,Fencing,Mixed,1
+1980,Great Britain,Swimming,Men,3
+1980,Great Britain,Gymnastics,Mixed,1
+1980,France,Shooting,Mixed,2
+1980,France,Gymnastics,Mixed,2
+1980,France,Boxing,Women,2
+1980,Australia,Swimming,Mixed,2
+1980,Australia,Athletics,Men,1
+1980,Australia,Gymnastics,Women,1
+1980,Japan,Boxing,Men,1
+1980,Japan,Wrestling,Men,1
+1980,Japan,Rowing,Women,1
+1980,Italy,Wrestling,Men,1
+1980,Italy,Rowing,Mixed,1
+1980,Canada,Shooting,Mixed,2
+1980,Canada,Fencing,Mixed,2
+1980,Canada,Wrestling,Men,6
+1980,Canada,Swimming,Men,1
+1980,Kenya,Swimming,Women,2
+1980,Kenya,Gymnastics,Mixed,3
+1980,Kenya,Rowing,Women,2
+1980,Kenya,Cycling,Women,2
+1980,Russia,Swimming,Men,2
+1980,Russia,Rowing,Mixed,1
+1980,Netherlands,Fencing,Men,1
+1980,Netherlands,Rowing,Mixed,3
+1980,Netherlands,Cycling,Women,4
+1980,Netherlands,Weightlifting,Mixed,3
+1980,Sweden,Cycling,Men,3
+1980,Sweden,Wrestling,Men,2
+1980,Sweden,Weightlifting,Women,1
+1980,Sweden,Boxing,Mixed,1
+1980,Sweden,Gymnastics,Women,1
+1980,Spain,Shooting,Men,4
+1980,Spain,Cycling,Men,1
+1980,Spain,Wrestling,Mixed,5
+1980,Spain,Swimming,Mixed,5
+1980,Spain,Weightlifting,Women,2
+1981,USA,Rowing,Men,8
+1981,USA,Shooting,Mixed,1
+1981,USA,Boxing,Mixed,7
+1981,USA,Wrestling,Women,3
+1981,Soviet Union,Fencing,Mixed,3
+1981,Soviet Union,Gymnastics,Mixed,1
+1981,Soviet Union,Boxing,Men,6
+1981,Soviet Union,Athletics,Women,3
+1981,Soviet Union,Rowing,Men,8
+1981,China,Boxing,Women,2
+1981,China,Fencing,Men,2
+1981,China,Rowing,Mixed,1
+1981,Germany,Cycling,Men,7
+1981,Germany,Swimming,Women,10
+1981,Germany,Gymnastics,Men,9
+1981,Germany,Boxing,Women,3
+1981,Germany,Rowing,Women,10
+1981,Great Britain,Swimming,Women,1
+1981,Great Britain,Shooting,Women,2
+1981,Great Britain,Gymnastics,Men,2
+1981,Great Britain,Athletics,Mixed,2
+1981,Australia,Rowing,Mixed,1
+1981,Australia,Cycling,Women,2
+1981,Australia,Boxing,Men,1
+1981,Japan,Athletics,Mixed,2
+1981,Japan,Shooting,Men,2
+1981,Italy,Boxing,Women,1
+1981,Italy,Gymnastics,Men,1
+1981,Italy,Weightlifting,Women,2
+1981,Italy,Athletics,Women,2
+1981,Canada,Cycling,Men,1
+1981,Kenya,Gymnastics,Women,1
+1981,Kenya,Boxing,Women,3
+1981,Russia,Swimming,Mixed,1
+1981,Russia,Gymnastics,Mixed,1
+1981,Russia,Cycling,Women,1
+1981,Netherlands,Gymnastics,Mixed,2
+1981,Netherlands,Shooting,Men,1
+1981,Netherlands,Fencing,Mixed,1
+1981,Netherlands,Rowing,Women,1
+1981,Sweden,Cycling,Men,1
+1981,Sweden,Boxing,Women,2
+1981,Spain,Gymnastics,Men,1
+1981,Spain,Shooting,Women,2
+1981,Spain,Rowing,Mixed,1
+1982,USA,Wrestling,Women,2
+1982,USA,Fencing,Mixed,2
+1982,USA,Swimming,Men,3
+1982,USA,Boxing,Men,5
+1982,USA,Gymnastics,Mixed,5
+1982,Soviet Union,Shooting,Women,6
+1982,Soviet Union,Rowing,Mixed,2
+1982,Soviet Union,Fencing,Mixed,2
+1982,Soviet Union,Gymnastics,Men,3
+1982,China,Shooting,Men,3
+1982,China,Athletics,Women,2
+1982,China,Wrestling,Mixed,4
+1982,China,Boxing,Women,2
+1982,Great Britain,Shooting,Women,1
+1982,Great Britain,Weightlifting,Women,2
+1982,Great Britain,Swimming,Women,3
+1982,Great Britain,Gymnastics,Women,1
+1982,Great Britain,Boxing,Mixed,2
+1982,France,Boxing,Men,2
+1982,France,Rowing,Mixed,1
+1982,France,Gymnastics,Women,1
+1982,Australia,Wrestling,Women,3
+1982,Australia,Gymnastics,Women,2
+1982,Australia,Cycling,Men,3
+1982,Australia,Weightlifting,Mixed,4
+1982,Japan,Wrestling,Women,1
+1982,Japan,Shooting,Men,1
+1982,Italy,Gymnastics,Mixed,7
+1982,Italy,Shooting,Mixed,3
+1982,Italy,Weightlifting,Mixed,2
+1982,Italy,Swimming,Women,3
+1982,Italy,Rowing,Women,4
+1982,Canada,Athletics,Mixed,1
+1982,Canada,Cycling,Women,2
+1982,Canada,Shooting,Mixed,1
+1982,Kenya,Gymnastics,Women,3
+1982,Kenya,Wrestling,Men,3
+1982,Kenya,Rowing,Mixed,2
+1982,Kenya,Boxing,Women,1
+1982,Kenya,Cycling,Women,3
+1982,Russia,Shooting,Women,1
+1982,Russia,Cycling,Women,2
+1982,Russia,Boxing,Mixed,2
+1982,Russia,Swimming,Mixed,2
+1982,Russia,Wrestling,Men,2
+1982,Netherlands,Shooting,Women,1
+1982,Netherlands,Gymnastics,Men,2
+1982,Netherlands,Athletics,Men,1
+1982,Sweden,Rowing,Men,2
+1982,Sweden,Athletics,Men,2
+1982,Sweden,Cycling,Women,2
+1982,Spain,Weightlifting,Men,1
+1983,USA,Boxing,Mixed,4
+1983,USA,Gymnastics,Mixed,3
+1983,USA,Cycling,Women,6
+1983,USA,Athletics,Women,11
+1983,USA,Wrestling,Men,4
+1983,Soviet Union,Cycling,Mixed,4
+1983,Soviet Union,Gymnastics,Mixed,3
+1983,Soviet Union,Athletics,Women,5
+1983,Soviet Union,Shooting,Men,3
+1983,Soviet Union,Weightlifting,Women,4
+1983,China,Cycling,Women,5
+1983,China,Wrestling,Women,2
+1983,China,Rowing,Men,3
+1983,China,Boxing,Mixed,3
+1983,China,Gymnastics,Mixed,3
+1983,Germany,Cycling,Women,2
+1983,Germany,Shooting,Mixed,4
+1983,Germany,Rowing,Mixed,5
+1983,Germany,Swimming,Mixed,6
+1983,Germany,Wrestling,Men,3
+1983,Great Britain,Shooting,Men,2
+1983,Great Britain,Swimming,Mixed,2
+1983,Great Britain,Weightlifting,Mixed,2
+1983,Great Britain,Cycling,Men,1
+1983,France,Boxing,Women,2
+1983,France,Athletics,Men,1
+1983,France,Shooting,Men,4
+1983,France,Gymnastics,Women,3
+1983,Australia,Gymnastics,Women,4
+1983,Australia,Wrestling,Mixed,1
+1983,Australia,Rowing,Women,6
+1983,Australia,Weightlifting,Mixed,5
+1983,Japan,Athletics,Mixed,4
+1983,Japan,Cycling,Men,3
+1983,Japan,Boxing,Mixed,3
+1983,Japan,Shooting,Mixed,7
+1983,Japan,Wrestling,Men,6
+1983,Italy,Fencing,Men,1
+1983,Italy,Athletics,Mixed,1
+1983,Italy,Boxing,Men,1
+1983,Italy,Cycling,Mixed,1
+1983,Italy,Shooting,Mixed,1
+1983,Canada,Rowing,Mixed,1
+1983,Canada,Cycling,Men,3
+1983,Canada,Fencing,Mixed,3
+1983,Kenya,Weightlifting,Mixed,1
+1983,Russia,Wrestling,Women,2
+1983,Russia,Rowing,Men,3
+1983,Russia,Cycling,Women,1
+1983,Netherlands,Rowing,Mixed,2
+1983,Netherlands,Boxing,Women,1
+1983,Netherlands,Swimming,Women,1
+1983,Sweden,Wrestling,Women,1
+1983,Sweden,Boxing,Women,2
+1983,Sweden,Shooting,Women,2
+1983,Sweden,Gymnastics,Mixed,3
+1983,Sweden,Fencing,Women,1
+1983,Spain,Cycling,Mixed,1
+1983,Spain,Gymnastics,Women,2
+1983,Spain,Swimming,Men,1
+1983,Spain,Boxing,Women,1
+1984,USA,Boxing,Men,8
+1984,USA,Gymnastics,Women,7
+1984,USA,Cycling,Men,6
+1984,USA,Fencing,Women,5
+1984,Soviet Union,Fencing,Women,6
+1984,Soviet Union,Weightlifting,Men,10
+1984,Soviet Union,Athletics,Men,5
+1984,Soviet Union,Wrestling,Men,1
+1984,China,Fencing,Women,1
+1984,China,Weightlifting,Men,2
+1984,China,Cycling,Men,3
+1984,China,Wrestling,Mixed,1
+1984,China,Gymnastics,Men,2
+1984,Germany,Boxing,Women,1
+1984,Germany,Athletics,Men,1
+1984,Germany,Weightlifting,Men,5
+1984,Germany,Shooting,Mixed,2
+1984,Germany,Swimming,Men,1
+1984,Great Britain,Weightlifting,Women,3
+1984,Great Britain,Athletics,Women,7
+1984,Great Britain,Swimming,Women,1
+1984,Great Britain,Gymnastics,Mixed,6
+1984,France,Gymnastics,Men,2
+1984,France,Swimming,Women,1
+1984,Australia,Wrestling,Men,2
+1984,Australia,Fencing,Men,1
+1984,Australia,Gymnastics,Men,1
+1984,Australia,Shooting,Women,1
+1984,Japan,Shooting,Men,1
+1984,Japan,Gymnastics,Women,1
+1984,Italy,Wrestling,Men,2
+1984,Italy,Fencing,Men,2
+1984,Italy,Swimming,Women,1
+1984,Italy,Shooting,Women,2
+1984,Italy,Cycling,Men,1
+1984,Canada,Boxing,Women,3
+1984,Canada,Athletics,Mixed,2
+1984,Kenya,Rowing,Women,4
+1984,Kenya,Fencing,Mixed,2
+1984,Russia,Gymnastics,Men,8
+1984,Russia,Weightlifting,Women,2
+1984,Russia,Athletics,Men,5
+1984,Russia,Shooting,Mixed,3
+1984,Russia,Rowing,Women,4
+1984,Netherlands,Boxing,Women,9
+1984,Netherlands,Wrestling,Men,7
+1984,Netherlands,Cycling,Mixed,3
+1984,Netherlands,Athletics,Mixed,1
+1984,Sweden,Weightlifting,Mixed,1
+1984,Spain,Boxing,Mixed,4
+1984,Spain,Swimming,Men,1
+1984,Spain,Cycling,Women,5
+1984,Spain,Rowing,Women,2
+1984,Spain,Athletics,Men,2
+1985,USA,Shooting,Mixed,3
+1985,USA,Gymnastics,Women,1
+1985,USA,Fencing,Women,5
+1985,USA,Weightlifting,Mixed,2
+1985,Soviet Union,Wrestling,Mixed,1
+1985,Soviet Union,Fencing,Mixed,7
+1985,Soviet Union,Athletics,Women,2
+1985,Soviet Union,Shooting,Women,3
+1985,Soviet Union,Swimming,Mixed,6
+1985,China,Wrestling,Mixed,4
+1985,China,Swimming,Men,3
+1985,China,Shooting,Women,5
+1985,China,Gymnastics,Mixed,1
+1985,China,Rowing,Women,2
+1985,Germany,Wrestling,Mixed,3
+1985,Germany,Fencing,Women,4
+1985,Germany,Gymnastics,Women,1
+1985,Germany,Rowing,Men,2
+1985,Germany,Shooting,Men,1
+1985,Great Britain,Boxing,Men,3
+1985,Great Britain,Wrestling,Men,4
+1985,Great Britain,Shooting,Men,1
+1985,Great Britain,Rowing,Mixed,5
+1985,France,Fencing,Men,2
+1985,France,Swimming,Women,1
+1985,France,Cycling,Mixed,1
+1985,France,Athletics,Women,1
+1985,Australia,Cycling,Men,1
+1985,Australia,Athletics,Men,2
+1985,Japan,Cycling,Mixed,3
+1985,Japan,Gymnastics,Men,2
+1985,Japan,Boxing,Women,3
+1985,Italy,Rowing,Mixed,6
+1985,Italy,Gymnastics,Mixed,3
+1985,Italy,Shooting,Women,4
+1985,Italy,Wrestling,Women,1
+1985,Italy,Swimming,Women,1
+1985,Canada,Fencing,Mixed,2
+1985,Canada,Shooting,Women,2
+1985,Canada,Cycling,Women,1
+1985,Kenya,Cycling,Mixed,1
+1985,Kenya,Shooting,Women,2
+1985,Kenya,Fencing,Women,1
+1985,Kenya,Rowing,Mixed,1
+1985,Russia,Cycling,Men,2
+1985,Russia,Gymnastics,Women,3
+1985,Russia,Fencing,Mixed,4
+1985,Russia,Athletics,Mixed,5
+1985,Russia,Shooting,Men,2
+1985,Netherlands,Weightlifting,Men,1
+1985,Netherlands,Athletics,Men,2
+1985,Netherlands,Wrestling,Women,1
+1985,Sweden,Gymnastics,Mixed,2
+1985,Sweden,Fencing,Mixed,1
+1985,Sweden,Swimming,Women,2
+1985,Sweden,Cycling,Men,2
+1985,Sweden,Wrestling,Men,1
+1985,Spain,Swimming,Women,3
+1985,Spain,Boxing,Mixed,1
+1986,USA,Boxing,Mixed,1
+1986,Soviet Union,Swimming,Women,3
+1986,Soviet Union,Athletics,Mixed,1
+1986,Soviet Union,Cycling,Women,3
+1986,China,Cycling,Men,1
+1986,China,Fencing,Mixed,2
+1986,China,Athletics,Men,1
+1986,China,Boxing,Men,1
+1986,Germany,Fencing,Men,5
+1986,Germany,Athletics,Men,1
+1986,Germany,Cycling,Women,2
+1986,Germany,Shooting,Men,4
+1986,Germany,Wrestling,Mixed,1
+1986,Great Britain,Rowing,Women,2
+1986,France,Fencing,Men,2
+1986,France,Rowing,Men,1
+1986,France,Shooting,Women,4
+1986,Australia,Shooting,Mixed,2
+1986,Australia,Cycling,Men,2
+1986,Australia,Swimming,Men,3
+1986,Australia,Weightlifting,Women,2
+1986,Japan,Cycling,Men,4
+1986,Japan,Shooting,Women,1
+1986,Italy,Athletics,Mixed,1
+1986,Italy,Shooting,Men,3
+1986,Italy,Fencing,Men,2
+1986,Italy,Wrestling,Men,3
+1986,Italy,Weightlifting,Mixed,3
+1986,Canada,Boxing,Women,4
+1986,Canada,Weightlifting,Men,3
+1986,Canada,Cycling,Women,3
+1986,Canada,Fencing,Mixed,1
+1986,Kenya,Rowing,Men,1
+1986,Kenya,Cycling,Men,1
+1986,Russia,Cycling,Mixed,2
+1986,Russia,Athletics,Mixed,1
+1986,Russia,Rowing,Men,3
+1986,Russia,Gymnastics,Men,5
+1986,Netherlands,Gymnastics,Women,1
+1986,Netherlands,Boxing,Men,1
+1986,Sweden,Fencing,Women,2
+1986,Sweden,Athletics,Men,2
+1986,Sweden,Rowing,Women,1
+1986,Spain,Fencing,Women,1
+1986,Spain,Cycling,Mixed,1
+1986,Spain,Weightlifting,Men,2
+1986,Spain,Wrestling,Mixed,2
+1987,USA,Boxing,Women,2
+1987,USA,Shooting,Women,4
+1987,USA,Weightlifting,Women,1
+1987,USA,Rowing,Men,2
+1987,Soviet Union,Rowing,Mixed,3
+1987,Soviet Union,Gymnastics,Mixed,4
+1987,Soviet Union,Swimming,Women,4
+1987,China,Athletics,Mixed,1
+1987,China,Swimming,Men,1
+1987,China,Fencing,Men,3
+1987,China,Weightlifting,Men,4
+1987,Germany,Swimming,Mixed,3
+1987,Germany,Weightlifting,Men,3
+1987,Germany,Shooting,Mixed,6
+1987,Germany,Athletics,Mixed,6
+1987,France,Shooting,Women,1
+1987,France,Rowing,Men,2
+1987,France,Weightlifting,Mixed,3
+1987,France,Cycling,Women,1
+1987,Australia,Rowing,Men,1
+1987,Australia,Athletics,Women,1
+1987,Japan,Gymnastics,Men,1
+1987,Japan,Boxing,Men,2
+1987,Italy,Athletics,Men,2
+1987,Italy,Wrestling,Mixed,1
+1987,Italy,Shooting,Women,1
+1987,Canada,Weightlifting,Men,1
+1987,Canada,Boxing,Men,1
+1987,Kenya,Boxing,Men,4
+1987,Kenya,Fencing,Men,2
+1987,Kenya,Cycling,Women,2
+1987,Kenya,Athletics,Men,2
+1987,Kenya,Shooting,Mixed,3
+1987,Russia,Weightlifting,Mixed,5
+1987,Russia,Rowing,Men,2
+1987,Russia,Cycling,Mixed,5
+1987,Russia,Athletics,Mixed,2
+1987,Netherlands,Gymnastics,Men,7
+1987,Netherlands,Wrestling,Mixed,1
+1987,Netherlands,Rowing,Mixed,1
+1987,Sweden,Swimming,Women,3
+1987,Sweden,Fencing,Mixed,1
+1987,Sweden,Wrestling,Mixed,1
+1987,Sweden,Cycling,Mixed,1
+1987,Sweden,Rowing,Men,1
+1987,Spain,Swimming,Women,1
+1987,Spain,Cycling,Women,2
+1987,Spain,Shooting,Mixed,1
+1987,Spain,Rowing,Women,3
+1987,Spain,Gymnastics,Men,4
+1988,USA,Athletics,Men,6
+1988,USA,Wrestling,Women,4
+1988,USA,Gymnastics,Mixed,5
+1988,Soviet Union,Rowing,Men,4
+1988,Soviet Union,Wrestling,Mixed,3
+1988,Soviet Union,Boxing,Mixed,3
+1988,Soviet Union,Weightlifting,Men,5
+1988,Soviet Union,Cycling,Men,4
+1988,China,Shooting,Mixed,4
+1988,China,Rowing,Women,6
+1988,China,Cycling,Men,4
+1988,China,Gymnastics,Women,5
+1988,China,Weightlifting,Women,2
+1988,Germany,Cycling,Men,3
+1988,Germany,Athletics,Women,4
+1988,Germany,Wrestling,Mixed,3
+1988,Germany,Weightlifting,Men,1
+1988,Germany,Swimming,Men,1
+1988,Great Britain,Cycling,Women,3
+1988,Great Britain,Gymnastics,Women,1
+1988,France,Weightlifting,Women,2
+1988,France,Gymnastics,Men,1
+1988,Australia,Fencing,Mixed,1
+1988,Australia,Shooting,Mixed,3
+1988,Japan,Boxing,Men,1
+1988,Italy,Swimming,Women,6
+1988,Italy,Rowing,Women,6
+1988,Italy,Shooting,Men,4
+1988,Italy,Fencing,Mixed,5
+1988,Canada,Wrestling,Men,3
+1988,Canada,Weightlifting,Mixed,1
+1988,Canada,Cycling,Women,5
+1988,Canada,Rowing,Men,1
+1988,Canada,Athletics,Mixed,2
+1988,Kenya,Athletics,Men,3
+1988,Kenya,Fencing,Men,3
+1988,Kenya,Boxing,Women,2
+1988,Kenya,Swimming,Men,3
+1988,Russia,Shooting,Women,3
+1988,Russia,Rowing,Women,3
+1988,Russia,Fencing,Men,1
+1988,Russia,Weightlifting,Women,1
+1988,Netherlands,Weightlifting,Women,1
+1988,Netherlands,Shooting,Women,2
+1988,Netherlands,Wrestling,Men,2
+1988,Netherlands,Fencing,Mixed,2
+1988,Netherlands,Swimming,Men,2
+1988,Sweden,Athletics,Mixed,2
+1988,Sweden,Boxing,Women,1
+1989,USA,Rowing,Men,4
+1989,USA,Fencing,Women,7
+1989,USA,Gymnastics,Men,3
+1989,USA,Shooting,Mixed,6
+1989,Soviet Union,Swimming,Men,1
+1989,Soviet Union,Fencing,Men,2
+1989,Soviet Union,Shooting,Men,2
+1989,China,Athletics,Women,3
+1989,China,Fencing,Mixed,10
+1989,China,Gymnastics,Women,1
+1989,China,Wrestling,Women,5
+1989,Germany,Wrestling,Men,2
+1989,Germany,Gymnastics,Mixed,2
+1989,Germany,Swimming,Men,3
+1989,Germany,Boxing,Mixed,3
+1989,Germany,Shooting,Mixed,3
+1989,Great Britain,Swimming,Mixed,4
+1989,Great Britain,Wrestling,Mixed,3
+1989,Great Britain,Rowing,Women,3
+1989,Great Britain,Athletics,Mixed,4
+1989,France,Boxing,Mixed,1
+1989,France,Weightlifting,Women,2
+1989,France,Wrestling,Men,2
+1989,Australia,Cycling,Women,1
+1989,Australia,Athletics,Women,1
+1989,Australia,Swimming,Mixed,1
+1989,Japan,Boxing,Men,1
+1989,Italy,Boxing,Mixed,2
+1989,Italy,Shooting,Women,4
+1989,Italy,Weightlifting,Men,1
+1989,Italy,Rowing,Mixed,2
+1989,Canada,Rowing,Women,1
+1989,Canada,Weightlifting,Mixed,1
+1989,Kenya,Boxing,Mixed,3
+1989,Kenya,Athletics,Men,1
+1989,Kenya,Cycling,Men,3
+1989,Kenya,Shooting,Mixed,3
+1989,Netherlands,Weightlifting,Mixed,2
+1989,Netherlands,Fencing,Men,1
+1989,Netherlands,Swimming,Men,2
+1989,Netherlands,Cycling,Mixed,3
+1989,Sweden,Wrestling,Mixed,2
+1989,Sweden,Fencing,Mixed,1
+1989,Spain,Rowing,Mixed,3
+1989,Spain,Athletics,Women,1
+1989,Spain,Gymnastics,Women,2
+1989,Spain,Weightlifting,Men,1
+1990,USA,Shooting,Mixed,2
+1990,USA,Weightlifting,Men,8
+1990,USA,Athletics,Mixed,7
+1990,USA,Boxing,Mixed,5
+1990,USA,Fencing,Mixed,6
+1990,Soviet Union,Gymnastics,Women,4
+1990,Soviet Union,Swimming,Men,1
+1990,Soviet Union,Fencing,Women,6
+1990,Soviet Union,Shooting,Women,1
+1990,China,Wrestling,Mixed,1
+1990,Germany,Rowing,Mixed,2
+1990,Germany,Shooting,Mixed,6
+1990,Germany,Weightlifting,Mixed,1
+1990,Germany,Gymnastics,Mixed,3
+1990,Germany,Wrestling,Men,4
+1990,Great Britain,Wrestling,Mixed,1
+1990,Great Britain,Boxing,Mixed,1
+1990,France,Weightlifting,Mixed,4
+1990,France,Fencing,Men,7
+1990,France,Athletics,Mixed,1
+1990,France,Shooting,Men,7
+1990,France,Boxing,Men,5
+1990,Australia,Athletics,Mixed,5
+1990,Australia,Swimming,Women,2
+1990,Australia,Weightlifting,Mixed,1
+1990,Australia,Fencing,Men,2
+1990,Australia,Boxing,Mixed,4
+1990,Japan,Athletics,Women,1
+1990,Japan,Swimming,Mixed,1
+1990,Japan,Gymnastics,Mixed,1
+1990,Japan,Cycling,Mixed,1
+1990,Italy,Cycling,Men,1
+1990,Canada,Weightlifting,Women,2
+1990,Canada,Gymnastics,Men,1
+1990,Canada,Fencing,Mixed,3
+1990,Kenya,Boxing,Men,5
+1990,Kenya,Shooting,Women,2
+1990,Kenya,Weightlifting,Mixed,3
+1990,Kenya,Swimming,Mixed,3
+1990,Kenya,Fencing,Women,2
+1990,Russia,Shooting,Women,2
+1990,Russia,Rowing,Women,4
+1990,Russia,Weightlifting,Women,3
+1990,Russia,Fencing,Mixed,2
+1990,Russia,Wrestling,Women,2
+1990,Netherlands,Rowing,Men,2
+1990,Netherlands,Cycling,Mixed,2
+1990,Sweden,Boxing,Mixed,7
+1990,Sweden,Gymnastics,Mixed,6
+1990,Sweden,Shooting,Women,2
+1990,Sweden,Rowing,Mixed,4
+1990,Sweden,Swimming,Mixed,5
+1990,Spain,Fencing,Women,1
+1990,Spain,Gymnastics,Mixed,1
+1990,Spain,Boxing,Women,1
+1990,Spain,Weightlifting,Men,3
+1990,Spain,Athletics,Women,1
+1991,USA,Cycling,Mixed,7
+1991,USA,Fencing,Women,9
+1991,USA,Gymnastics,Men,11
+1991,USA,Rowing,Women,5
+1991,USA,Shooting,Mixed,11
+1991,Soviet Union,Boxing,Men,8
+1991,Soviet Union,Gymnastics,Men,3
+1991,Soviet Union,Rowing,Women,9
+1991,Soviet Union,Athletics,Women,10
+1991,Soviet Union,Cycling,Mixed,5
+1991,China,Athletics,Men,7
+1991,China,Rowing,Men,7
+1991,China,Fencing,Men,2
+1991,China,Swimming,Mixed,3
+1991,China,Cycling,Mixed,2
+1991,Germany,Swimming,Men,3
+1991,Germany,Rowing,Mixed,1
+1991,Germany,Boxing,Men,5
+1991,Germany,Cycling,Mixed,3
+1991,Germany,Weightlifting,Women,2
+1991,France,Swimming,Mixed,1
+1991,France,Fencing,Mixed,3
+1991,France,Shooting,Women,2
+1991,Australia,Shooting,Mixed,3
+1991,Australia,Swimming,Women,2
+1991,Australia,Rowing,Men,3
+1991,Australia,Boxing,Men,2
+1991,Japan,Shooting,Women,1
+1991,Japan,Wrestling,Mixed,3
+1991,Italy,Weightlifting,Mixed,1
+1991,Italy,Boxing,Men,1
+1991,Italy,Gymnastics,Men,1
+1991,Italy,Wrestling,Women,1
+1991,Canada,Athletics,Men,1
+1991,Canada,Gymnastics,Women,1
+1991,Canada,Shooting,Women,1
+1991,Canada,Fencing,Mixed,2
+1991,Kenya,Athletics,Mixed,3
+1991,Russia,Gymnastics,Women,2
+1991,Russia,Swimming,Mixed,1
+1991,Russia,Rowing,Women,3
+1991,Netherlands,Rowing,Men,2
+1991,Netherlands,Fencing,Women,1
+1991,Netherlands,Boxing,Men,1
+1991,Netherlands,Weightlifting,Mixed,3
+1991,Sweden,Boxing,Mixed,1
+1991,Sweden,Shooting,Men,1
+1991,Sweden,Wrestling,Women,1
+1991,Sweden,Weightlifting,Men,2
+1991,Spain,Swimming,Women,1
+1991,Spain,Shooting,Men,1
+1991,Spain,Boxing,Men,2
+1992,USA,Cycling,Women,6
+1992,USA,Rowing,Mixed,3
+1992,USA,Weightlifting,Women,7
+1992,USA,Swimming,Men,4
+1992,USA,Wrestling,Women,4
+1992,Soviet Union,Cycling,Women,1
+1992,Soviet Union,Boxing,Mixed,2
+1992,Soviet Union,Weightlifting,Women,4
+1992,China,Boxing,Mixed,3
+1992,China,Athletics,Women,4
+1992,China,Fencing,Women,2
+1992,China,Weightlifting,Women,3
+1992,Germany,Shooting,Men,3
+1992,Germany,Fencing,Mixed,6
+1992,Germany,Wrestling,Men,1
+1992,Germany,Gymnastics,Mixed,4
+1992,Germany,Rowing,Men,1
+1992,Great Britain,Weightlifting,Mixed,2
+1992,Great Britain,Fencing,Men,3
+1992,Great Britain,Shooting,Women,1
+1992,Great Britain,Wrestling,Women,1
+1992,France,Cycling,Mixed,1
+1992,France,Shooting,Mixed,1
+1992,France,Athletics,Women,2
+1992,Australia,Cycling,Women,2
+1992,Australia,Boxing,Men,1
+1992,Australia,Wrestling,Mixed,1
+1992,Australia,Swimming,Mixed,2
+1992,Japan,Shooting,Men,2
+1992,Japan,Weightlifting,Mixed,1
+1992,Japan,Boxing,Men,3
+1992,Japan,Rowing,Women,1
+1992,Japan,Swimming,Men,2
+1992,Italy,Fencing,Mixed,1
+1992,Italy,Cycling,Mixed,1
+1992,Canada,Boxing,Mixed,2
+1992,Canada,Cycling,Mixed,1
+1992,Canada,Rowing,Women,1
+1992,Kenya,Gymnastics,Women,2
+1992,Russia,Cycling,Mixed,2
+1992,Russia,Athletics,Women,2
+1992,Russia,Fencing,Mixed,1
+1992,Russia,Gymnastics,Mixed,1
+1992,Netherlands,Cycling,Men,1
+1992,Netherlands,Weightlifting,Women,1
+1992,Netherlands,Fencing,Mixed,2
+1992,Netherlands,Rowing,Mixed,1
+1992,Netherlands,Swimming,Men,1
+1992,Sweden,Boxing,Men,1
+1992,Sweden,Rowing,Women,3
+1992,Sweden,Weightlifting,Men,1
+1992,Spain,Boxing,Men,1
+1992,Spain,Wrestling,Women,1
+1992,Spain,Weightlifting,Men,1
+1993,USA,Boxing,Men,1
+1993,USA,Wrestling,Women,1
+1993,USA,Cycling,Men,1
+1993,USA,Gymnastics,Men,2
+1993,USA,Swimming,Women,1
+1993,Soviet Union,Cycling,Men,1
+1993,Soviet Union,Swimming,Men,3
+1993,Soviet Union,Wrestling,Men,1
+1993,Soviet Union,Weightlifting,Mixed,2
+1993,China,Gymnastics,Mixed,3
+1993,China,Weightlifting,Women,7
+1993,China,Swimming,Men,5
+1993,China,Boxing,Men,6
+1993,China,Rowing,Women,5
+1993,Germany,Rowing,Mixed,2
+1993,Germany,Fencing,Women,2
+1993,Great Britain,Wrestling,Men,5
+1993,Great Britain,Gymnastics,Women,4
+1993,Great Britain,Athletics,Mixed,2
+1993,Great Britain,Cycling,Women,2
+1993,Great Britain,Weightlifting,Women,2
+1993,France,Swimming,Women,2
+1993,France,Athletics,Women,2
+1993,France,Gymnastics,Mixed,3
+1993,France,Fencing,Men,2
+1993,France,Weightlifting,Men,2
+1993,Australia,Boxing,Mixed,1
+1993,Australia,Swimming,Mixed,8
+1993,Australia,Wrestling,Women,4
+1993,Australia,Shooting,Men,1
+1993,Japan,Rowing,Men,1
+1993,Japan,Weightlifting,Mixed,3
+1993,Japan,Wrestling,Men,1
+1993,Japan,Swimming,Mixed,1
+1993,Japan,Boxing,Men,1
+1993,Italy,Wrestling,Mixed,2
+1993,Italy,Weightlifting,Women,1
+1993,Italy,Shooting,Women,3
+1993,Italy,Swimming,Mixed,2
+1993,Canada,Weightlifting,Men,1
+1993,Canada,Cycling,Mixed,2
+1993,Canada,Rowing,Men,4
+1993,Canada,Wrestling,Men,1
+1993,Kenya,Gymnastics,Women,3
+1993,Kenya,Athletics,Men,3
+1993,Kenya,Wrestling,Mixed,2
+1993,Russia,Boxing,Women,1
+1993,Russia,Swimming,Women,2
+1993,Russia,Cycling,Women,1
+1993,Russia,Athletics,Men,1
+1993,Netherlands,Athletics,Men,2
+1993,Netherlands,Cycling,Mixed,2
+1993,Netherlands,Boxing,Mixed,7
+1993,Netherlands,Weightlifting,Men,3
+1993,Sweden,Gymnastics,Men,3
+1993,Sweden,Fencing,Women,2
+1993,Sweden,Shooting,Men,3
+1993,Sweden,Athletics,Women,2
+1993,Sweden,Rowing,Men,2
+1993,Spain,Weightlifting,Women,5
+1993,Spain,Rowing,Women,5
+1993,Spain,Fencing,Women,3
+1993,Spain,Athletics,Women,1
+1993,Spain,Gymnastics,Women,3
+1994,USA,Athletics,Women,2
+1994,Soviet Union,Boxing,Men,4
+1994,Soviet Union,Fencing,Women,1
+1994,Soviet Union,Athletics,Men,3
+1994,Soviet Union,Gymnastics,Mixed,3
+1994,Soviet Union,Swimming,Women,2
+1994,China,Fencing,Men,7
+1994,China,Cycling,Mixed,3
+1994,China,Athletics,Men,5
+1994,China,Rowing,Men,2
+1994,China,Shooting,Mixed,6
+1994,Germany,Shooting,Women,4
+1994,Germany,Boxing,Mixed,4
+1994,Germany,Swimming,Women,2
+1994,Germany,Weightlifting,Women,4
+1994,Germany,Wrestling,Women,4
+1994,Great Britain,Weightlifting,Men,5
+1994,Great Britain,Cycling,Women,3
+1994,Great Britain,Athletics,Mixed,2
+1994,France,Wrestling,Women,3
+1994,France,Rowing,Mixed,3
+1994,France,Gymnastics,Men,4
+1994,France,Weightlifting,Mixed,3
+1994,France,Boxing,Women,6
+1994,Australia,Gymnastics,Mixed,5
+1994,Australia,Fencing,Mixed,1
+1994,Australia,Shooting,Women,3
+1994,Australia,Athletics,Women,8
+1994,Australia,Cycling,Mixed,8
+1994,Japan,Rowing,Mixed,2
+1994,Japan,Swimming,Mixed,1
+1994,Japan,Weightlifting,Women,2
+1994,Japan,Athletics,Mixed,2
+1994,Italy,Gymnastics,Men,1
+1994,Italy,Boxing,Women,1
+1994,Canada,Boxing,Women,7
+1994,Canada,Fencing,Women,4
+1994,Canada,Shooting,Women,4
+1994,Canada,Wrestling,Mixed,3
+1994,Canada,Rowing,Mixed,2
+1994,Kenya,Fencing,Mixed,3
+1994,Kenya,Athletics,Men,2
+1994,Kenya,Cycling,Women,2
+1994,Russia,Athletics,Mixed,2
+1994,Russia,Weightlifting,Mixed,2
+1994,Russia,Gymnastics,Women,3
+1994,Russia,Rowing,Mixed,1
+1994,Russia,Shooting,Men,3
+1994,Netherlands,Shooting,Mixed,1
+1994,Netherlands,Swimming,Mixed,2
+1994,Netherlands,Athletics,Men,2
+1994,Netherlands,Wrestling,Women,3
+1994,Sweden,Fencing,Women,1
+1994,Sweden,Swimming,Mixed,1
+1994,Sweden,Shooting,Men,2
+1994,Spain,Weightlifting,Women,3
+1994,Spain,Athletics,Men,1
+1994,Spain,Boxing,Mixed,2
+1995,USA,Shooting,Mixed,5
+1995,USA,Athletics,Women,2
+1995,USA,Gymnastics,Men,6
+1995,USA,Wrestling,Mixed,3
+1995,USA,Weightlifting,Mixed,3
+1995,Soviet Union,Fencing,Women,4
+1995,Soviet Union,Shooting,Men,6
+1995,Soviet Union,Athletics,Men,1
+1995,Soviet Union,Boxing,Women,2
+1995,Soviet Union,Gymnastics,Mixed,3
+1995,China,Fencing,Mixed,5
+1995,China,Weightlifting,Mixed,1
+1995,China,Swimming,Mixed,3
+1995,China,Rowing,Mixed,3
+1995,China,Shooting,Women,5
+1995,Germany,Fencing,Women,1
+1995,Germany,Rowing,Mixed,4
+1995,Germany,Cycling,Women,5
+1995,Germany,Athletics,Mixed,3
+1995,Great Britain,Swimming,Men,2
+1995,Great Britain,Weightlifting,Men,2
+1995,Great Britain,Boxing,Mixed,2
+1995,Great Britain,Wrestling,Women,3
+1995,France,Boxing,Women,1
+1995,France,Gymnastics,Mixed,1
+1995,France,Fencing,Mixed,2
+1995,France,Wrestling,Mixed,2
+1995,France,Cycling,Women,2
+1995,Australia,Athletics,Mixed,3
+1995,Australia,Shooting,Women,2
+1995,Australia,Wrestling,Women,3
+1995,Australia,Weightlifting,Men,2
+1995,Australia,Cycling,Women,2
+1995,Japan,Swimming,Women,2
+1995,Japan,Shooting,Men,2
+1995,Japan,Wrestling,Women,2
+1995,Italy,Weightlifting,Mixed,1
+1995,Italy,Gymnastics,Men,5
+1995,Italy,Rowing,Mixed,4
+1995,Italy,Shooting,Men,3
+1995,Italy,Athletics,Mixed,5
+1995,Canada,Rowing,Women,1
+1995,Canada,Swimming,Mixed,2
+1995,Kenya,Gymnastics,Men,2
+1995,Kenya,Boxing,Men,1
+1995,Russia,Fencing,Mixed,3
+1995,Russia,Boxing,Women,2
+1995,Russia,Shooting,Men,1
+1995,Russia,Gymnastics,Women,3
+1995,Netherlands,Rowing,Women,2
+1995,Netherlands,Weightlifting,Women,3
+1995,Netherlands,Swimming,Women,2
+1995,Netherlands,Cycling,Men,1
+1995,Sweden,Fencing,Women,2
+1995,Sweden,Gymnastics,Women,1
+1995,Sweden,Swimming,Women,1
+1995,Sweden,Shooting,Men,1
+1995,Spain,Fencing,Men,2
+1995,Spain,Cycling,Women,2
+1995,Spain,Gymnastics,Women,2
+1996,USA,Swimming,Men,8
+1996,USA,Fencing,Mixed,2
+1996,USA,Wrestling,Men,6
+1996,USA,Gymnastics,Mixed,6
+1996,USA,Rowing,Men,6
+1996,Soviet Union,Cycling,Mixed,9
+1996,Soviet Union,Fencing,Men,2
+1996,Soviet Union,Wrestling,Men,6
+1996,Soviet Union,Shooting,Mixed,3
+1996,Soviet Union,Gymnastics,Women,4
+1996,China,Athletics,Women,4
+1996,China,Rowing,Men,5
+1996,China,Wrestling,Women,6
+1996,China,Cycling,Women,2
+1996,Germany,Gymnastics,Mixed,4
+1996,Germany,Fencing,Men,9
+1996,Germany,Boxing,Mixed,7
+1996,Germany,Shooting,Women,8
+1996,Great Britain,Weightlifting,Mixed,1
+1996,Great Britain,Gymnastics,Men,1
+1996,France,Swimming,Women,1
+1996,France,Boxing,Men,3
+1996,France,Fencing,Mixed,2
+1996,France,Weightlifting,Mixed,2
+1996,France,Shooting,Mixed,1
+1996,Australia,Shooting,Women,1
+1996,Australia,Athletics,Women,2
+1996,Australia,Rowing,Mixed,3
+1996,Australia,Wrestling,Mixed,1
+1996,Japan,Fencing,Mixed,2
+1996,Japan,Shooting,Women,1
+1996,Japan,Weightlifting,Men,2
+1996,Italy,Boxing,Women,1
+1996,Italy,Weightlifting,Men,2
+1996,Italy,Swimming,Women,1
+1996,Canada,Boxing,Men,1
+1996,Canada,Gymnastics,Men,1
+1996,Canada,Shooting,Men,2
+1996,Kenya,Boxing,Women,1
+1996,Kenya,Gymnastics,Men,3
+1996,Russia,Shooting,Mixed,1
+1996,Russia,Cycling,Mixed,3
+1996,Russia,Weightlifting,Men,3
+1996,Russia,Wrestling,Women,2
+1996,Russia,Athletics,Mixed,1
+1996,Netherlands,Wrestling,Mixed,1
+1996,Netherlands,Swimming,Men,1
+1996,Netherlands,Shooting,Mixed,2
+1996,Netherlands,Rowing,Mixed,1
+1996,Sweden,Fencing,Men,1
+1996,Sweden,Gymnastics,Women,2
+1996,Sweden,Wrestling,Men,1
+1996,Sweden,Shooting,Women,3
+1996,Sweden,Boxing,Mixed,2
+1996,Spain,Swimming,Women,3
+1996,Spain,Cycling,Men,1
+1996,Spain,Wrestling,Men,2
+1996,Spain,Athletics,Men,1
+1997,USA,Rowing,Men,3
+1997,USA,Swimming,Men,1
+1997,USA,Boxing,Men,6
+1997,USA,Shooting,Women,6
+1997,USA,Gymnastics,Mixed,3
+1997,Soviet Union,Athletics,Mixed,3
+1997,Soviet Union,Weightlifting,Men,4
+1997,Soviet Union,Boxing,Mixed,1
+1997,Soviet Union,Rowing,Women,2
+1997,Soviet Union,Wrestling,Women,2
+1997,China,Swimming,Women,3
+1997,China,Shooting,Women,2
+1997,China,Weightlifting,Women,2
+1997,China,Athletics,Women,3
+1997,Germany,Rowing,Mixed,5
+1997,Germany,Gymnastics,Mixed,1
+1997,Germany,Athletics,Mixed,4
+1997,Germany,Swimming,Men,9
+1997,Great Britain,Athletics,Women,5
+1997,Great Britain,Wrestling,Mixed,7
+1997,Great Britain,Swimming,Men,3
+1997,Great Britain,Boxing,Women,2
+1997,Great Britain,Shooting,Mixed,7
+1997,France,Gymnastics,Men,6
+1997,France,Athletics,Men,3
+1997,France,Fencing,Mixed,2
+1997,France,Shooting,Women,5
+1997,France,Weightlifting,Mixed,4
+1997,Japan,Wrestling,Mixed,2
+1997,Japan,Gymnastics,Women,1
+1997,Japan,Athletics,Men,2
+1997,Canada,Swimming,Women,4
+1997,Canada,Shooting,Women,1
+1997,Canada,Rowing,Men,3
+1997,Canada,Boxing,Women,4
+1997,Canada,Weightlifting,Women,1
+1997,Kenya,Boxing,Men,3
+1997,Kenya,Athletics,Men,1
+1997,Kenya,Swimming,Mixed,1
+1997,Russia,Swimming,Men,2
+1997,Russia,Shooting,Women,1
+1997,Russia,Rowing,Women,1
+1997,Russia,Athletics,Women,2
+1997,Russia,Fencing,Women,1
+1997,Netherlands,Rowing,Women,1
+1997,Netherlands,Shooting,Women,2
+1997,Netherlands,Athletics,Mixed,1
+1997,Sweden,Weightlifting,Men,2
+1997,Sweden,Rowing,Mixed,3
+1997,Sweden,Swimming,Men,1
+1997,Sweden,Fencing,Mixed,1
+1997,Sweden,Cycling,Mixed,5
+1997,Spain,Boxing,Women,3
+1997,Spain,Shooting,Mixed,4
+1997,Spain,Cycling,Men,4
+1998,USA,Swimming,Women,2
+1998,USA,Athletics,Women,7
+1998,USA,Boxing,Men,4
+1998,USA,Shooting,Women,5
+1998,USA,Gymnastics,Mixed,6
+1998,Soviet Union,Wrestling,Mixed,1
+1998,Soviet Union,Cycling,Mixed,3
+1998,Soviet Union,Athletics,Mixed,3
+1998,China,Athletics,Women,6
+1998,China,Swimming,Mixed,3
+1998,China,Wrestling,Men,6
+1998,China,Gymnastics,Mixed,1
+1998,China,Rowing,Mixed,6
+1998,Germany,Rowing,Women,5
+1998,Germany,Weightlifting,Men,6
+1998,Germany,Gymnastics,Women,3
+1998,Germany,Cycling,Women,4
+1998,Great Britain,Rowing,Men,1
+1998,Great Britain,Boxing,Mixed,1
+1998,Great Britain,Athletics,Mixed,1
+1998,Great Britain,Wrestling,Women,1
+1998,France,Gymnastics,Men,4
+1998,France,Boxing,Men,4
+1998,France,Shooting,Mixed,5
+1998,France,Rowing,Mixed,3
+1998,France,Wrestling,Women,5
+1998,Australia,Boxing,Women,2
+1998,Australia,Fencing,Women,2
+1998,Australia,Gymnastics,Women,3
+1998,Australia,Cycling,Mixed,2
+1998,Japan,Cycling,Mixed,3
+1998,Japan,Gymnastics,Women,5
+1998,Japan,Weightlifting,Women,4
+1998,Japan,Wrestling,Men,2
+1998,Japan,Shooting,Women,5
+1998,Italy,Gymnastics,Women,2
+1998,Italy,Weightlifting,Men,5
+1998,Italy,Athletics,Mixed,3
+1998,Italy,Wrestling,Women,1
+1998,Canada,Fencing,Women,1
+1998,Canada,Gymnastics,Women,7
+1998,Canada,Boxing,Mixed,2
+1998,Canada,Weightlifting,Men,5
+1998,Canada,Shooting,Men,4
+1998,Kenya,Rowing,Women,3
+1998,Russia,Wrestling,Women,1
+1998,Russia,Fencing,Women,1
+1998,Russia,Athletics,Mixed,1
+1998,Netherlands,Wrestling,Mixed,1
+1998,Netherlands,Gymnastics,Women,7
+1998,Netherlands,Swimming,Women,2
+1998,Netherlands,Boxing,Women,3
+1998,Netherlands,Fencing,Men,4
+1998,Sweden,Cycling,Women,4
+1998,Sweden,Weightlifting,Men,2
+1998,Spain,Boxing,Women,1
+1998,Spain,Athletics,Women,1
+1999,USA,Athletics,Men,3
+1999,USA,Swimming,Men,1
+1999,USA,Boxing,Mixed,1
+1999,Soviet Union,Rowing,Women,3
+1999,Soviet Union,Gymnastics,Mixed,4
+1999,Soviet Union,Swimming,Women,3
+1999,China,Boxing,Mixed,1
+1999,China,Wrestling,Mixed,2
+1999,China,Shooting,Mixed,4
+1999,China,Swimming,Men,2
+1999,Germany,Gymnastics,Men,5
+1999,Germany,Athletics,Women,7
+1999,Germany,Boxing,Women,1
+1999,Germany,Fencing,Mixed,1
+1999,Germany,Wrestling,Men,1
+1999,Great Britain,Swimming,Women,1
+1999,Great Britain,Wrestling,Mixed,1
+1999,Great Britain,Fencing,Women,1
+1999,Great Britain,Weightlifting,Men,1
+1999,France,Fencing,Mixed,1
+1999,France,Boxing,Mixed,1
+1999,Australia,Athletics,Men,7
+1999,Australia,Weightlifting,Men,3
+1999,Australia,Rowing,Mixed,5
+1999,Australia,Shooting,Men,4
+1999,Australia,Swimming,Men,3
+1999,Japan,Wrestling,Women,2
+1999,Japan,Fencing,Women,1
+1999,Japan,Rowing,Mixed,2
+1999,Japan,Cycling,Women,3
+1999,Japan,Swimming,Mixed,1
+1999,Italy,Rowing,Mixed,1
+1999,Canada,Swimming,Men,1
+1999,Canada,Gymnastics,Women,3
+1999,Canada,Wrestling,Women,2
+1999,Canada,Rowing,Men,1
+1999,Canada,Shooting,Mixed,1
+1999,Kenya,Fencing,Women,2
+1999,Kenya,Cycling,Women,3
+1999,Kenya,Wrestling,Women,1
+1999,Kenya,Gymnastics,Men,2
+1999,Kenya,Rowing,Men,3
+1999,Russia,Wrestling,Mixed,1
+1999,Russia,Cycling,Mixed,3
+1999,Russia,Shooting,Mixed,1
+1999,Netherlands,Weightlifting,Men,2
+1999,Netherlands,Athletics,Men,1
+1999,Sweden,Cycling,Women,3
+1999,Sweden,Wrestling,Women,2
+1999,Sweden,Boxing,Men,1
+1999,Sweden,Weightlifting,Women,1
+1999,Sweden,Athletics,Women,3
+1999,Spain,Fencing,Women,3
+1999,Spain,Weightlifting,Women,1
+1999,Spain,Gymnastics,Men,2
+2000,USA,Swimming,Mixed,2
+2000,USA,Cycling,Women,4
+2000,USA,Athletics,Women,1
+2000,USA,Gymnastics,Women,1
+2000,Soviet Union,Boxing,Mixed,3
+2000,Soviet Union,Swimming,Women,1
+2000,Soviet Union,Rowing,Mixed,1
+2000,Soviet Union,Gymnastics,Mixed,5
+2000,China,Fencing,Mixed,6
+2000,China,Wrestling,Men,6
+2000,China,Rowing,Mixed,4
+2000,China,Cycling,Mixed,3
+2000,China,Shooting,Mixed,6
+2000,Germany,Weightlifting,Mixed,1
+2000,Germany,Shooting,Men,3
+2000,Germany,Rowing,Mixed,4
+2000,Germany,Boxing,Mixed,5
+2000,Germany,Wrestling,Women,6
+2000,Great Britain,Fencing,Men,1
+2000,Great Britain,Wrestling,Women,1
+2000,Great Britain,Cycling,Women,5
+2000,Great Britain,Swimming,Women,1
+2000,France,Athletics,Women,1
+2000,Australia,Cycling,Women,3
+2000,Australia,Weightlifting,Women,4
+2000,Australia,Gymnastics,Men,3
+2000,Australia,Shooting,Mixed,2
+2000,Australia,Athletics,Women,3
+2000,Japan,Gymnastics,Men,3
+2000,Japan,Rowing,Mixed,4
+2000,Japan,Cycling,Women,5
+2000,Japan,Shooting,Mixed,3
+2000,Italy,Fencing,Women,1
+2000,Canada,Rowing,Mixed,1
+2000,Kenya,Rowing,Men,2
+2000,Kenya,Wrestling,Men,1
+2000,Russia,Athletics,Women,1
+2000,Russia,Cycling,Men,2
+2000,Russia,Fencing,Women,2
+2000,Netherlands,Athletics,Men,1
+2000,Netherlands,Weightlifting,Mixed,1
+2000,Sweden,Wrestling,Women,1
+2000,Sweden,Shooting,Men,1
+2000,Sweden,Weightlifting,Mixed,1
+2000,Spain,Weightlifting,Men,3
+2000,Spain,Fencing,Men,3
+2000,Spain,Boxing,Women,3
+2001,USA,Swimming,Women,6
+2001,USA,Rowing,Women,2
+2001,USA,Shooting,Women,3
+2001,USA,Weightlifting,Men,3
+2001,Soviet Union,Gymnastics,Men,3
+2001,Soviet Union,Athletics,Men,1
+2001,Soviet Union,Cycling,Women,1
+2001,Soviet Union,Fencing,Women,3
+2001,Soviet Union,Swimming,Mixed,3
+2001,China,Weightlifting,Women,2
+2001,China,Athletics,Mixed,7
+2001,China,Fencing,Men,3
+2001,China,Swimming,Mixed,5
+2001,Germany,Weightlifting,Women,2
+2001,Germany,Athletics,Mixed,1
+2001,Germany,Gymnastics,Women,1
+2001,Germany,Boxing,Women,1
+2001,Great Britain,Cycling,Women,1
+2001,Great Britain,Fencing,Mixed,4
+2001,Great Britain,Shooting,Women,4
+2001,Great Britain,Rowing,Men,1
+2001,Great Britain,Swimming,Men,2
+2001,France,Athletics,Men,2
+2001,France,Fencing,Men,1
+2001,France,Shooting,Women,2
+2001,Australia,Athletics,Women,2
+2001,Australia,Gymnastics,Mixed,2
+2001,Australia,Weightlifting,Women,2
+2001,Japan,Fencing,Women,1
+2001,Japan,Weightlifting,Men,4
+2001,Italy,Shooting,Women,3
+2001,Italy,Athletics,Women,2
+2001,Italy,Swimming,Men,3
+2001,Italy,Cycling,Mixed,1
+2001,Canada,Cycling,Mixed,2
+2001,Canada,Boxing,Women,1
+2001,Canada,Athletics,Women,1
+2001,Kenya,Shooting,Mixed,1
+2001,Kenya,Swimming,Men,1
+2001,Russia,Cycling,Men,1
+2001,Russia,Rowing,Women,4
+2001,Russia,Wrestling,Mixed,1
+2001,Russia,Gymnastics,Mixed,5
+2001,Netherlands,Rowing,Men,1
+2001,Sweden,Fencing,Women,1
+2001,Sweden,Cycling,Mixed,1
+2001,Sweden,Swimming,Mixed,2
+2001,Sweden,Rowing,Mixed,1
+2001,Sweden,Weightlifting,Mixed,1
+2001,Spain,Wrestling,Men,1
+2001,Spain,Cycling,Men,1
+2002,USA,Boxing,Women,2
+2002,USA,Gymnastics,Women,4
+2002,USA,Rowing,Women,4
+2002,USA,Wrestling,Men,2
+2002,Soviet Union,Wrestling,Mixed,8
+2002,Soviet Union,Fencing,Mixed,11
+2002,Soviet Union,Boxing,Mixed,7
+2002,Soviet Union,Shooting,Men,12
+2002,Soviet Union,Cycling,Mixed,7
+2002,China,Weightlifting,Men,9
+2002,China,Swimming,Mixed,6
+2002,China,Cycling,Men,4
+2002,China,Shooting,Men,4
+2002,China,Rowing,Mixed,6
+2002,Germany,Fencing,Women,5
+2002,Germany,Boxing,Women,6
+2002,Germany,Gymnastics,Men,5
+2002,Germany,Weightlifting,Mixed,5
+2002,Germany,Shooting,Men,6
+2002,Great Britain,Swimming,Men,2
+2002,Great Britain,Wrestling,Mixed,2
+2002,Great Britain,Boxing,Mixed,1
+2002,Great Britain,Gymnastics,Mixed,1
+2002,Great Britain,Fencing,Mixed,1
+2002,France,Shooting,Men,1
+2002,France,Fencing,Men,3
+2002,France,Wrestling,Men,1
+2002,France,Cycling,Mixed,2
+2002,Australia,Weightlifting,Mixed,1
+2002,Australia,Athletics,Women,2
+2002,Australia,Boxing,Women,1
+2002,Japan,Rowing,Women,1
+2002,Japan,Athletics,Mixed,1
+2002,Italy,Wrestling,Women,1
+2002,Italy,Weightlifting,Mixed,1
+2002,Italy,Rowing,Men,1
+2002,Italy,Cycling,Women,1
+2002,Canada,Athletics,Women,2
+2002,Canada,Wrestling,Mixed,3
+2002,Kenya,Weightlifting,Men,2
+2002,Kenya,Boxing,Women,3
+2002,Kenya,Shooting,Mixed,2
+2002,Russia,Gymnastics,Mixed,1
+2002,Russia,Cycling,Men,1
+2002,Netherlands,Cycling,Mixed,3
+2002,Netherlands,Athletics,Mixed,1
+2002,Netherlands,Gymnastics,Mixed,3
+2002,Sweden,Swimming,Women,1
+2002,Sweden,Gymnastics,Women,2
+2002,Sweden,Cycling,Men,1
+2002,Spain,Fencing,Mixed,1
+2002,Spain,Wrestling,Women,1
+2002,Spain,Boxing,Mixed,1
+2002,Spain,Gymnastics,Mixed,1
+2003,USA,Boxing,Women,2
+2003,USA,Athletics,Men,1
+2003,USA,Shooting,Women,2
+2003,Soviet Union,Gymnastics,Men,5
+2003,Soviet Union,Fencing,Mixed,1
+2003,Soviet Union,Wrestling,Men,2
+2003,Soviet Union,Athletics,Women,1
+2003,Soviet Union,Weightlifting,Women,3
+2003,China,Gymnastics,Men,4
+2003,China,Fencing,Mixed,7
+2003,China,Boxing,Women,7
+2003,China,Wrestling,Mixed,1
+2003,China,Rowing,Mixed,9
+2003,Germany,Gymnastics,Mixed,1
+2003,Germany,Athletics,Men,2
+2003,Germany,Cycling,Mixed,5
+2003,Germany,Shooting,Mixed,1
+2003,Great Britain,Rowing,Women,1
+2003,Great Britain,Boxing,Men,1
+2003,Great Britain,Athletics,Women,1
+2003,France,Cycling,Women,1
+2003,France,Gymnastics,Men,6
+2003,France,Weightlifting,Men,1
+2003,France,Boxing,Women,2
+2003,France,Athletics,Men,2
+2003,Australia,Fencing,Men,2
+2003,Australia,Rowing,Men,1
+2003,Australia,Boxing,Women,3
+2003,Australia,Cycling,Mixed,3
+2003,Australia,Wrestling,Mixed,3
+2003,Japan,Gymnastics,Mixed,6
+2003,Japan,Cycling,Men,2
+2003,Japan,Wrestling,Mixed,4
+2003,Japan,Rowing,Men,6
+2003,Italy,Cycling,Women,2
+2003,Italy,Gymnastics,Mixed,3
+2003,Italy,Athletics,Mixed,2
+2003,Italy,Boxing,Men,2
+2003,Italy,Rowing,Women,2
+2003,Canada,Cycling,Mixed,2
+2003,Kenya,Fencing,Men,1
+2003,Russia,Swimming,Men,4
+2003,Russia,Weightlifting,Women,3
+2003,Russia,Athletics,Mixed,1
+2003,Russia,Wrestling,Men,7
+2003,Russia,Shooting,Men,4
+2003,Netherlands,Rowing,Women,1
+2003,Netherlands,Swimming,Women,3
+2003,Netherlands,Wrestling,Men,1
+2003,Netherlands,Cycling,Mixed,1
+2003,Sweden,Fencing,Mixed,2
+2003,Sweden,Weightlifting,Men,1
+2003,Sweden,Boxing,Mixed,1
+2003,Sweden,Cycling,Mixed,2
+2003,Spain,Cycling,Women,1
+2003,Spain,Shooting,Mixed,1
+2004,USA,Athletics,Women,1
+2004,USA,Fencing,Men,2
+2004,USA,Gymnastics,Men,2
+2004,USA,Weightlifting,Men,3
+2004,Soviet Union,Swimming,Mixed,5
+2004,Soviet Union,Athletics,Women,7
+2004,Soviet Union,Boxing,Women,1
+2004,Soviet Union,Rowing,Men,7
+2004,Soviet Union,Weightlifting,Mixed,6
+2004,China,Swimming,Men,1
+2004,China,Athletics,Men,1
+2004,China,Wrestling,Men,2
+2004,Germany,Wrestling,Mixed,1
+2004,Germany,Fencing,Women,2
+2004,Germany,Swimming,Mixed,2
+2004,Germany,Cycling,Men,1
+2004,Germany,Rowing,Women,4
+2004,Great Britain,Rowing,Men,1
+2004,Great Britain,Cycling,Mixed,1
+2004,France,Cycling,Women,2
+2004,France,Weightlifting,Mixed,3
+2004,France,Gymnastics,Men,4
+2004,France,Swimming,Men,2
+2004,France,Rowing,Men,2
+2004,Australia,Rowing,Mixed,3
+2004,Australia,Swimming,Mixed,5
+2004,Australia,Shooting,Women,3
+2004,Australia,Weightlifting,Women,3
+2004,Australia,Boxing,Men,5
+2004,Japan,Rowing,Mixed,2
+2004,Japan,Fencing,Women,5
+2004,Japan,Cycling,Men,2
+2004,Japan,Swimming,Mixed,2
+2004,Italy,Rowing,Men,1
+2004,Italy,Shooting,Mixed,1
+2004,Italy,Athletics,Men,2
+2004,Italy,Boxing,Men,1
+2004,Italy,Swimming,Men,1
+2004,Canada,Swimming,Women,2
+2004,Canada,Shooting,Mixed,4
+2004,Canada,Rowing,Mixed,1
+2004,Canada,Gymnastics,Men,2
+2004,Canada,Boxing,Women,2
+2004,Kenya,Athletics,Mixed,1
+2004,Kenya,Fencing,Mixed,2
+2004,Russia,Boxing,Mixed,2
+2004,Russia,Swimming,Men,1
+2004,Russia,Gymnastics,Women,2
+2004,Russia,Rowing,Mixed,1
+2004,Netherlands,Fencing,Men,3
+2004,Netherlands,Athletics,Mixed,1
+2004,Netherlands,Rowing,Women,3
+2004,Netherlands,Swimming,Women,3
+2004,Netherlands,Wrestling,Women,3
+2004,Sweden,Weightlifting,Women,1
+2004,Sweden,Shooting,Men,1
+2004,Sweden,Wrestling,Women,2
+2004,Sweden,Rowing,Mixed,1
+2004,Sweden,Boxing,Mixed,1
+2004,Spain,Rowing,Men,1
+2004,Spain,Swimming,Mixed,1
+2004,Spain,Weightlifting,Mixed,2
+2004,Spain,Athletics,Men,4
+2004,Spain,Gymnastics,Mixed,5
+2005,USA,Athletics,Women,2
+2005,USA,Cycling,Men,6
+2005,USA,Weightlifting,Mixed,1
+2005,USA,Wrestling,Men,7
+2005,USA,Gymnastics,Mixed,1
+2005,Soviet Union,Fencing,Men,3
+2005,Soviet Union,Weightlifting,Mixed,3
+2005,Soviet Union,Boxing,Women,4
+2005,Soviet Union,Shooting,Mixed,2
+2005,Soviet Union,Rowing,Women,5
+2005,China,Shooting,Women,4
+2005,China,Fencing,Mixed,5
+2005,China,Boxing,Women,6
+2005,China,Wrestling,Mixed,3
+2005,Germany,Wrestling,Men,5
+2005,Germany,Fencing,Mixed,4
+2005,Germany,Rowing,Men,11
+2005,Germany,Boxing,Mixed,2
+2005,Germany,Athletics,Men,5
+2005,Great Britain,Wrestling,Men,2
+2005,Great Britain,Cycling,Women,1
+2005,Great Britain,Rowing,Women,2
+2005,Great Britain,Swimming,Women,1
+2005,Great Britain,Gymnastics,Men,1
+2005,France,Rowing,Mixed,4
+2005,France,Fencing,Mixed,1
+2005,France,Weightlifting,Men,2
+2005,France,Boxing,Women,2
+2005,Japan,Boxing,Men,2
+2005,Japan,Shooting,Mixed,2
+2005,Canada,Wrestling,Mixed,1
+2005,Canada,Boxing,Mixed,1
+2005,Canada,Athletics,Men,1
+2005,Kenya,Boxing,Mixed,1
+2005,Russia,Rowing,Mixed,5
+2005,Russia,Boxing,Mixed,4
+2005,Russia,Athletics,Men,2
+2005,Russia,Wrestling,Men,4
+2005,Russia,Shooting,Women,6
+2005,Netherlands,Athletics,Mixed,2
+2005,Netherlands,Wrestling,Mixed,2
+2005,Netherlands,Fencing,Men,3
+2005,Netherlands,Gymnastics,Mixed,1
+2005,Sweden,Weightlifting,Women,1
+2005,Sweden,Wrestling,Men,2
+2005,Sweden,Fencing,Women,1
+2005,Sweden,Swimming,Men,1
+2005,Spain,Cycling,Mixed,3
+2005,Spain,Boxing,Mixed,2
+2005,Spain,Swimming,Mixed,2
+2005,Spain,Shooting,Men,3
+2005,Spain,Fencing,Mixed,2
+2006,USA,Boxing,Women,5
+2006,USA,Swimming,Mixed,1
+2006,USA,Shooting,Men,2
+2006,Soviet Union,Fencing,Men,1
+2006,Soviet Union,Swimming,Mixed,1
+2006,Soviet Union,Athletics,Women,4
+2006,Soviet Union,Weightlifting,Mixed,4
+2006,Soviet Union,Gymnastics,Men,5
+2006,China,Rowing,Men,1
+2006,China,Wrestling,Women,1
+2006,Germany,Swimming,Men,6
+2006,Germany,Boxing,Mixed,8
+2006,Germany,Fencing,Men,7
+2006,Germany,Weightlifting,Women,4
+2006,Germany,Athletics,Men,2
+2006,Great Britain,Rowing,Men,2
+2006,Great Britain,Cycling,Women,1
+2006,Great Britain,Fencing,Men,2
+2006,France,Athletics,Women,1
+2006,France,Wrestling,Women,3
+2006,France,Weightlifting,Women,3
+2006,France,Boxing,Men,1
+2006,France,Fencing,Mixed,2
+2006,Australia,Weightlifting,Mixed,1
+2006,Japan,Swimming,Mixed,1
+2006,Japan,Rowing,Women,1
+2006,Italy,Athletics,Men,7
+2006,Italy,Cycling,Men,4
+2006,Italy,Boxing,Women,2
+2006,Italy,Rowing,Mixed,4
+2006,Canada,Rowing,Women,1
+2006,Canada,Gymnastics,Mixed,1
+2006,Canada,Weightlifting,Men,2
+2006,Kenya,Gymnastics,Men,2
+2006,Kenya,Cycling,Men,3
+2006,Kenya,Rowing,Women,3
+2006,Kenya,Shooting,Men,1
+2006,Russia,Boxing,Men,2
+2006,Russia,Gymnastics,Men,1
+2006,Russia,Rowing,Mixed,1
+2006,Russia,Cycling,Mixed,1
+2006,Netherlands,Wrestling,Men,1
+2006,Netherlands,Swimming,Men,1
+2006,Netherlands,Athletics,Men,2
+2006,Sweden,Fencing,Mixed,1
+2006,Sweden,Cycling,Men,2
+2006,Spain,Swimming,Men,1
+2006,Spain,Athletics,Mixed,1
+2006,Spain,Boxing,Men,1
+2007,USA,Shooting,Mixed,4
+2007,USA,Fencing,Mixed,2
+2007,USA,Wrestling,Women,2
+2007,USA,Weightlifting,Mixed,6
+2007,Soviet Union,Cycling,Mixed,8
+2007,Soviet Union,Rowing,Women,7
+2007,Soviet Union,Gymnastics,Mixed,10
+2007,Soviet Union,Wrestling,Men,8
+2007,Soviet Union,Fencing,Mixed,6
+2007,China,Swimming,Women,2
+2007,China,Fencing,Women,6
+2007,China,Wrestling,Mixed,3
+2007,China,Shooting,Mixed,2
+2007,China,Athletics,Mixed,4
+2007,Germany,Fencing,Mixed,4
+2007,Germany,Swimming,Women,1
+2007,Germany,Shooting,Men,3
+2007,Germany,Rowing,Women,1
+2007,Germany,Boxing,Men,4
+2007,Great Britain,Rowing,Men,1
+2007,France,Boxing,Women,1
+2007,Australia,Boxing,Mixed,2
+2007,Japan,Gymnastics,Men,7
+2007,Japan,Boxing,Mixed,6
+2007,Japan,Wrestling,Women,3
+2007,Japan,Fencing,Women,4
+2007,Japan,Shooting,Men,3
+2007,Italy,Gymnastics,Mixed,1
+2007,Canada,Athletics,Women,3
+2007,Canada,Shooting,Women,2
+2007,Canada,Swimming,Men,3
+2007,Canada,Weightlifting,Women,3
+2007,Canada,Boxing,Men,2
+2007,Kenya,Swimming,Mixed,1
+2007,Kenya,Rowing,Mixed,2
+2007,Kenya,Boxing,Mixed,1
+2007,Russia,Wrestling,Men,2
+2007,Netherlands,Wrestling,Mixed,4
+2007,Netherlands,Cycling,Mixed,2
+2007,Netherlands,Gymnastics,Mixed,7
+2007,Netherlands,Athletics,Mixed,3
+2007,Netherlands,Boxing,Mixed,7
+2007,Sweden,Swimming,Women,3
+2007,Sweden,Gymnastics,Men,1
+2007,Sweden,Weightlifting,Women,1
+2007,Sweden,Athletics,Mixed,7
+2007,Sweden,Cycling,Mixed,2
+2007,Spain,Athletics,Women,7
+2007,Spain,Rowing,Mixed,2
+2007,Spain,Cycling,Women,2
+2007,Spain,Fencing,Mixed,2
+2007,Spain,Boxing,Men,4
+2008,USA,Rowing,Mixed,3
+2008,USA,Gymnastics,Women,6
+2008,USA,Fencing,Men,5
+2008,USA,Cycling,Women,4
+2008,USA,Weightlifting,Men,7
+2008,Soviet Union,Cycling,Mixed,3
+2008,Soviet Union,Rowing,Women,3
+2008,Soviet Union,Shooting,Mixed,2
+2008,Soviet Union,Fencing,Mixed,1
+2008,Soviet Union,Boxing,Men,4
+2008,China,Shooting,Men,2
+2008,China,Cycling,Men,3
+2008,China,Gymnastics,Men,4
+2008,China,Wrestling,Women,1
+2008,Germany,Cycling,Men,4
+2008,Germany,Weightlifting,Mixed,1
+2008,Germany,Fencing,Mixed,2
+2008,Germany,Boxing,Mixed,3
+2008,Great Britain,Gymnastics,Men,4
+2008,Great Britain,Fencing,Men,4
+2008,Great Britain,Weightlifting,Women,3
+2008,Great Britain,Rowing,Women,5
+2008,Great Britain,Cycling,Women,5
+2008,France,Rowing,Men,3
+2008,France,Cycling,Men,4
+2008,France,Swimming,Men,1
+2008,France,Fencing,Men,6
+2008,Australia,Weightlifting,Mixed,3
+2008,Australia,Gymnastics,Mixed,4
+2008,Australia,Rowing,Mixed,5
+2008,Australia,Cycling,Men,3
+2008,Japan,Weightlifting,Mixed,5
+2008,Japan,Athletics,Men,6
+2008,Japan,Boxing,Men,4
+2008,Japan,Swimming,Men,2
+2008,Japan,Shooting,Mixed,3
+2008,Italy,Swimming,Men,2
+2008,Canada,Boxing,Women,2
+2008,Canada,Athletics,Men,3
+2008,Canada,Shooting,Men,1
+2008,Canada,Cycling,Men,1
+2008,Kenya,Athletics,Women,3
+2008,Kenya,Gymnastics,Women,3
+2008,Kenya,Swimming,Women,2
+2008,Kenya,Rowing,Men,2
+2008,Russia,Rowing,Women,2
+2008,Russia,Swimming,Men,2
+2008,Russia,Fencing,Mixed,2
+2008,Russia,Gymnastics,Women,3
+2008,Russia,Athletics,Mixed,2
+2008,Netherlands,Wrestling,Men,6
+2008,Netherlands,Weightlifting,Mixed,1
+2008,Netherlands,Fencing,Mixed,2
+2008,Netherlands,Swimming,Men,3
+2008,Netherlands,Athletics,Women,3
+2008,Sweden,Wrestling,Women,1
+2008,Sweden,Rowing,Men,3
+2008,Spain,Fencing,Men,1
+2008,Spain,Athletics,Women,1
+2008,Spain,Swimming,Men,1
+2009,USA,Athletics,Women,3
+2009,USA,Weightlifting,Men,4
+2009,USA,Wrestling,Men,2
+2009,USA,Shooting,Women,3
+2009,USA,Fencing,Women,2
+2009,Soviet Union,Wrestling,Men,3
+2009,Soviet Union,Gymnastics,Men,2
+2009,Soviet Union,Cycling,Mixed,2
+2009,Soviet Union,Rowing,Mixed,4
+2009,Soviet Union,Weightlifting,Mixed,1
+2009,China,Swimming,Men,5
+2009,China,Fencing,Men,4
+2009,China,Shooting,Mixed,4
+2009,China,Wrestling,Mixed,3
+2009,Germany,Weightlifting,Mixed,1
+2009,Germany,Gymnastics,Mixed,2
+2009,Germany,Wrestling,Men,1
+2009,Great Britain,Weightlifting,Men,2
+2009,Great Britain,Athletics,Mixed,1
+2009,Great Britain,Cycling,Mixed,1
+2009,Great Britain,Boxing,Men,2
+2009,France,Weightlifting,Men,1
+2009,France,Wrestling,Mixed,1
+2009,France,Fencing,Mixed,2
+2009,France,Cycling,Women,1
+2009,France,Gymnastics,Mixed,3
+2009,Australia,Weightlifting,Women,1
+2009,Australia,Rowing,Mixed,3
+2009,Australia,Cycling,Men,5
+2009,Australia,Athletics,Mixed,3
+2009,Australia,Shooting,Women,3
+2009,Japan,Weightlifting,Men,3
+2009,Japan,Cycling,Mixed,4
+2009,Japan,Gymnastics,Men,5
+2009,Japan,Rowing,Mixed,3
+2009,Japan,Fencing,Mixed,1
+2009,Italy,Boxing,Women,2
+2009,Canada,Gymnastics,Men,3
+2009,Canada,Fencing,Men,3
+2009,Canada,Rowing,Mixed,3
+2009,Canada,Cycling,Men,2
+2009,Canada,Boxing,Mixed,2
+2009,Kenya,Weightlifting,Men,1
+2009,Kenya,Gymnastics,Men,2
+2009,Kenya,Athletics,Men,1
+2009,Kenya,Cycling,Men,2
+2009,Kenya,Boxing,Men,2
+2009,Russia,Swimming,Men,3
+2009,Russia,Rowing,Mixed,1
+2009,Russia,Gymnastics,Mixed,3
+2009,Russia,Weightlifting,Mixed,2
+2009,Russia,Cycling,Mixed,1
+2009,Netherlands,Athletics,Women,1
+2009,Netherlands,Rowing,Women,3
+2009,Netherlands,Fencing,Mixed,5
+2009,Netherlands,Swimming,Men,3
+2009,Netherlands,Weightlifting,Women,1
+2009,Sweden,Swimming,Women,1
+2009,Sweden,Cycling,Men,2
+2009,Spain,Shooting,Men,2
+2009,Spain,Cycling,Women,1
+2009,Spain,Swimming,Women,1
+2009,Spain,Wrestling,Mixed,2
+2009,Spain,Athletics,Men,1
+2010,USA,Wrestling,Women,3
+2010,USA,Shooting,Mixed,3
+2010,USA,Weightlifting,Women,4
+2010,USA,Rowing,Mixed,1
+2010,USA,Fencing,Men,3
+2010,Soviet Union,Wrestling,Men,2
+2010,Soviet Union,Weightlifting,Women,1
+2010,Soviet Union,Rowing,Men,2
+2010,Soviet Union,Athletics,Men,4
+2010,China,Weightlifting,Men,1
+2010,China,Wrestling,Mixed,1
+2010,China,Swimming,Mixed,4
+2010,China,Fencing,Women,4
+2010,Germany,Athletics,Men,1
+2010,Germany,Gymnastics,Men,6
+2010,Germany,Shooting,Men,4
+2010,Germany,Swimming,Women,7
+2010,Germany,Fencing,Women,6
+2010,Great Britain,Swimming,Women,2
+2010,Great Britain,Gymnastics,Women,2
+2010,Great Britain,Athletics,Mixed,2
+2010,France,Cycling,Mixed,3
+2010,France,Wrestling,Mixed,4
+2010,France,Weightlifting,Women,3
+2010,France,Shooting,Women,1
+2010,Australia,Wrestling,Men,1
+2010,Australia,Gymnastics,Women,2
+2010,Australia,Athletics,Men,1
+2010,Japan,Rowing,Mixed,1
+2010,Italy,Shooting,Women,1
+2010,Italy,Wrestling,Men,1
+2010,Italy,Weightlifting,Mixed,1
+2010,Italy,Cycling,Mixed,1
+2010,Canada,Gymnastics,Women,1
+2010,Canada,Fencing,Mixed,1
+2010,Canada,Shooting,Women,1
+2010,Canada,Rowing,Men,2
+2010,Canada,Swimming,Women,1
+2010,Kenya,Cycling,Men,1
+2010,Kenya,Weightlifting,Women,2
+2010,Kenya,Swimming,Men,1
+2010,Kenya,Rowing,Women,1
+2010,Kenya,Athletics,Women,1
+2010,Russia,Boxing,Women,1
+2010,Russia,Wrestling,Women,1
+2010,Netherlands,Athletics,Men,2
+2010,Netherlands,Fencing,Men,1
+2010,Netherlands,Rowing,Women,1
+2010,Netherlands,Cycling,Women,1
+2010,Sweden,Swimming,Women,1
+2010,Sweden,Weightlifting,Men,2
+2010,Sweden,Fencing,Women,1
+2010,Sweden,Rowing,Men,1
+2010,Spain,Fencing,Women,1
+2010,Spain,Athletics,Women,1
+2011,USA,Boxing,Men,1
+2011,USA,Wrestling,Women,1
+2011,USA,Shooting,Mixed,1
+2011,USA,Gymnastics,Mixed,4
+2011,Soviet Union,Fencing,Mixed,1
+2011,China,Gymnastics,Mixed,4
+2011,China,Boxing,Men,8
+2011,China,Shooting,Mixed,5
+2011,China,Athletics,Men,8
+2011,China,Weightlifting,Mixed,4
+2011,Germany,Rowing,Men,3
+2011,Germany,Shooting,Women,2
+2011,Germany,Fencing,Men,4
+2011,Germany,Swimming,Women,4
+2011,Germany,Weightlifting,Mixed,2
+2011,Great Britain,Shooting,Mixed,4
+2011,Great Britain,Swimming,Mixed,3
+2011,Great Britain,Gymnastics,Women,4
+2011,Great Britain,Rowing,Men,3
+2011,Great Britain,Wrestling,Men,3
+2011,France,Wrestling,Men,2
+2011,France,Boxing,Women,1
+2011,France,Shooting,Men,1
+2011,Australia,Weightlifting,Women,1
+2011,Australia,Athletics,Men,2
+2011,Japan,Weightlifting,Men,4
+2011,Japan,Shooting,Women,1
+2011,Japan,Fencing,Mixed,3
+2011,Japan,Swimming,Mixed,2
+2011,Italy,Wrestling,Mixed,2
+2011,Italy,Rowing,Women,1
+2011,Italy,Swimming,Men,5
+2011,Italy,Shooting,Women,4
+2011,Italy,Boxing,Mixed,1
+2011,Canada,Weightlifting,Women,4
+2011,Canada,Swimming,Mixed,2
+2011,Canada,Wrestling,Women,3
+2011,Canada,Athletics,Women,2
+2011,Canada,Shooting,Mixed,1
+2011,Kenya,Gymnastics,Men,2
+2011,Kenya,Swimming,Women,2
+2011,Kenya,Weightlifting,Men,3
+2011,Kenya,Rowing,Men,1
+2011,Russia,Swimming,Women,1
+2011,Russia,Rowing,Men,1
+2011,Russia,Wrestling,Mixed,1
+2011,Russia,Weightlifting,Women,3
+2011,Russia,Gymnastics,Mixed,1
+2011,Netherlands,Swimming,Men,1
+2011,Netherlands,Boxing,Men,2
+2011,Netherlands,Fencing,Men,1
+2011,Sweden,Swimming,Women,2
+2011,Sweden,Cycling,Mixed,1
+2011,Spain,Rowing,Mixed,2
+2011,Spain,Wrestling,Women,4
+2012,USA,Weightlifting,Mixed,6
+2012,USA,Cycling,Men,5
+2012,USA,Wrestling,Women,1
+2012,USA,Gymnastics,Men,3
+2012,USA,Fencing,Women,5
+2012,Soviet Union,Athletics,Mixed,3
+2012,Soviet Union,Shooting,Women,7
+2012,Soviet Union,Fencing,Men,2
+2012,Soviet Union,Weightlifting,Mixed,5
+2012,Soviet Union,Gymnastics,Mixed,8
+2012,China,Wrestling,Men,4
+2012,China,Fencing,Women,6
+2012,China,Shooting,Women,2
+2012,China,Weightlifting,Mixed,2
+2012,China,Gymnastics,Men,2
+2012,Germany,Swimming,Women,2
+2012,Great Britain,Boxing,Men,2
+2012,Great Britain,Cycling,Men,2
+2012,France,Shooting,Women,1
+2012,France,Wrestling,Mixed,2
+2012,France,Rowing,Women,2
+2012,France,Swimming,Women,3
+2012,Australia,Wrestling,Men,1
+2012,Australia,Cycling,Women,1
+2012,Australia,Gymnastics,Mixed,1
+2012,Japan,Boxing,Women,3
+2012,Japan,Rowing,Mixed,3
+2012,Japan,Swimming,Mixed,2
+2012,Japan,Gymnastics,Men,1
+2012,Japan,Wrestling,Women,3
+2012,Italy,Swimming,Mixed,1
+2012,Italy,Shooting,Women,2
+2012,Italy,Rowing,Mixed,1
+2012,Italy,Wrestling,Women,2
+2012,Italy,Cycling,Mixed,4
+2012,Canada,Rowing,Mixed,2
+2012,Canada,Swimming,Mixed,4
+2012,Canada,Cycling,Men,2
+2012,Canada,Fencing,Mixed,3
+2012,Canada,Weightlifting,Women,2
+2012,Kenya,Swimming,Women,3
+2012,Kenya,Shooting,Men,1
+2012,Kenya,Fencing,Men,1
+2012,Russia,Weightlifting,Men,1
+2012,Russia,Wrestling,Men,1
+2012,Russia,Athletics,Mixed,1
+2012,Russia,Shooting,Women,2
+2012,Sweden,Shooting,Men,3
+2012,Sweden,Swimming,Men,3
+2012,Sweden,Weightlifting,Men,2
+2012,Sweden,Boxing,Women,3
+2012,Spain,Boxing,Men,2
+2012,Spain,Athletics,Women,3
+2012,Spain,Wrestling,Mixed,2
+2013,USA,Boxing,Women,4
+2013,USA,Cycling,Mixed,4
+2013,USA,Shooting,Women,1
+2013,USA,Rowing,Women,3
+2013,USA,Athletics,Mixed,3
+2013,Soviet Union,Athletics,Men,7
+2013,Soviet Union,Rowing,Women,8
+2013,Soviet Union,Wrestling,Mixed,8
+2013,Soviet Union,Gymnastics,Mixed,8
+2013,China,Shooting,Mixed,1
+2013,China,Wrestling,Women,4
+2013,China,Weightlifting,Mixed,8
+2013,China,Gymnastics,Men,8
+2013,China,Boxing,Mixed,4
+2013,Germany,Weightlifting,Women,4
+2013,Germany,Cycling,Mixed,1
+2013,Germany,Gymnastics,Women,2
+2013,Germany,Boxing,Men,2
+2013,Germany,Rowing,Men,2
+2013,Great Britain,Weightlifting,Mixed,1
+2013,Great Britain,Shooting,Women,1
+2013,France,Cycling,Women,3
+2013,France,Fencing,Women,4
+2013,France,Weightlifting,Mixed,2
+2013,France,Swimming,Mixed,1
+2013,France,Boxing,Men,3
+2013,Australia,Wrestling,Mixed,3
+2013,Australia,Swimming,Women,2
+2013,Australia,Rowing,Women,1
+2013,Japan,Cycling,Mixed,2
+2013,Japan,Rowing,Men,4
+2013,Japan,Shooting,Men,2
+2013,Japan,Swimming,Men,1
+2013,Italy,Swimming,Mixed,3
+2013,Italy,Shooting,Mixed,2
+2013,Italy,Fencing,Mixed,1
+2013,Italy,Gymnastics,Women,1
+2013,Canada,Gymnastics,Mixed,6
+2013,Canada,Cycling,Mixed,4
+2013,Canada,Weightlifting,Mixed,5
+2013,Canada,Shooting,Mixed,1
+2013,Canada,Athletics,Men,4
+2013,Kenya,Boxing,Mixed,1
+2013,Kenya,Gymnastics,Women,3
+2013,Kenya,Wrestling,Men,1
+2013,Kenya,Cycling,Mixed,2
+2013,Russia,Athletics,Women,1
+2013,Netherlands,Fencing,Mixed,4
+2013,Netherlands,Cycling,Men,3
+2013,Netherlands,Athletics,Mixed,1
+2013,Netherlands,Shooting,Mixed,2
+2013,Netherlands,Wrestling,Mixed,3
+2013,Sweden,Weightlifting,Mixed,3
+2013,Sweden,Wrestling,Men,1
+2013,Sweden,Swimming,Mixed,2
+2013,Sweden,Shooting,Women,3
+2013,Spain,Gymnastics,Mixed,2
+2013,Spain,Weightlifting,Men,1
+2013,Spain,Swimming,Women,4
+2013,Spain,Shooting,Women,7
+2014,USA,Rowing,Women,4
+2014,USA,Swimming,Men,5
+2014,USA,Gymnastics,Men,4
+2014,USA,Shooting,Men,1
+2014,USA,Fencing,Women,5
+2014,Soviet Union,Gymnastics,Mixed,5
+2014,Soviet Union,Weightlifting,Mixed,3
+2014,Soviet Union,Rowing,Men,7
+2014,Soviet Union,Swimming,Men,4
+2014,Soviet Union,Fencing,Men,3
+2014,China,Wrestling,Mixed,5
+2014,China,Weightlifting,Mixed,4
+2014,China,Swimming,Mixed,7
+2014,China,Gymnastics,Men,2
+2014,China,Boxing,Women,6
+2014,Germany,Swimming,Men,2
+2014,Germany,Fencing,Men,3
+2014,Germany,Gymnastics,Women,1
+2014,Germany,Wrestling,Men,3
+2014,Germany,Cycling,Men,4
+2014,Great Britain,Rowing,Women,3
+2014,Great Britain,Cycling,Men,2
+2014,Great Britain,Weightlifting,Men,1
+2014,Great Britain,Boxing,Mixed,1
+2014,France,Athletics,Mixed,1
+2014,France,Rowing,Men,2
+2014,France,Boxing,Mixed,1
+2014,France,Fencing,Women,4
+2014,France,Cycling,Women,1
+2014,Australia,Weightlifting,Men,2
+2014,Japan,Athletics,Mixed,2
+2014,Italy,Rowing,Mixed,2
+2014,Italy,Fencing,Men,2
+2014,Italy,Swimming,Men,1
+2014,Italy,Cycling,Men,2
+2014,Italy,Athletics,Men,1
+2014,Canada,Fencing,Mixed,1
+2014,Canada,Rowing,Mixed,1
+2014,Canada,Cycling,Mixed,1
+2014,Canada,Boxing,Mixed,2
+2014,Kenya,Weightlifting,Mixed,1
+2014,Kenya,Cycling,Mixed,2
+2014,Kenya,Rowing,Women,1
+2014,Kenya,Gymnastics,Men,1
+2014,Russia,Swimming,Mixed,1
+2014,Netherlands,Wrestling,Men,4
+2014,Netherlands,Boxing,Mixed,1
+2014,Netherlands,Athletics,Women,2
+2014,Netherlands,Fencing,Mixed,1
+2014,Netherlands,Rowing,Women,3
+2014,Sweden,Fencing,Women,5
+2014,Sweden,Rowing,Men,7
+2014,Sweden,Athletics,Mixed,4
+2014,Sweden,Gymnastics,Mixed,3
+2014,Sweden,Shooting,Mixed,2
+2014,Spain,Gymnastics,Mixed,1
+2014,Spain,Shooting,Women,1
+2015,USA,Cycling,Women,5
+2015,USA,Fencing,Men,7
+2015,USA,Athletics,Women,3
+2015,USA,Gymnastics,Women,6
+2015,Soviet Union,Cycling,Women,4
+2015,Soviet Union,Weightlifting,Men,3
+2015,Soviet Union,Shooting,Mixed,3
+2015,Soviet Union,Athletics,Men,9
+2015,Soviet Union,Rowing,Women,10
+2015,China,Rowing,Women,3
+2015,China,Athletics,Men,4
+2015,China,Cycling,Women,1
+2015,China,Gymnastics,Mixed,1
+2015,China,Weightlifting,Mixed,2
+2015,Germany,Cycling,Women,2
+2015,Germany,Gymnastics,Women,3
+2015,Germany,Athletics,Men,1
+2015,Germany,Weightlifting,Mixed,1
+2015,Germany,Fencing,Mixed,1
+2015,Great Britain,Weightlifting,Mixed,1
+2015,Great Britain,Shooting,Men,1
+2015,Great Britain,Rowing,Men,1
+2015,Great Britain,Boxing,Mixed,3
+2015,Great Britain,Cycling,Mixed,1
+2015,France,Athletics,Mixed,3
+2015,France,Boxing,Women,2
+2015,France,Weightlifting,Women,2
+2015,France,Gymnastics,Mixed,5
+2015,France,Wrestling,Women,6
+2015,Australia,Weightlifting,Women,1
+2015,Australia,Shooting,Mixed,2
+2015,Australia,Boxing,Mixed,1
+2015,Japan,Shooting,Men,1
+2015,Japan,Rowing,Women,2
+2015,Japan,Wrestling,Mixed,1
+2015,Italy,Gymnastics,Men,1
+2015,Italy,Athletics,Women,3
+2015,Italy,Wrestling,Women,1
+2015,Italy,Weightlifting,Women,4
+2015,Italy,Shooting,Women,6
+2015,Canada,Shooting,Mixed,2
+2015,Canada,Rowing,Mixed,1
+2015,Kenya,Boxing,Men,3
+2015,Kenya,Wrestling,Women,3
+2015,Kenya,Rowing,Women,2
+2015,Russia,Gymnastics,Mixed,1
+2015,Russia,Shooting,Women,1
+2015,Netherlands,Cycling,Men,1
+2015,Netherlands,Rowing,Men,1
+2015,Sweden,Rowing,Women,1
+2015,Sweden,Cycling,Men,2
+2015,Sweden,Wrestling,Women,2
+2015,Sweden,Shooting,Women,1
+2015,Sweden,Fencing,Men,2
+2015,Spain,Rowing,Women,2
+2015,Spain,Swimming,Mixed,3
+2015,Spain,Shooting,Men,5
+2015,Spain,Weightlifting,Women,5
+2015,Spain,Cycling,Mixed,1
+2016,USA,Fencing,Men,2
+2016,USA,Rowing,Men,1
+2016,USA,Swimming,Men,2
+2016,USA,Cycling,Mixed,3
+2016,Soviet Union,Swimming,Mixed,1
+2016,Soviet Union,Boxing,Mixed,1
+2016,Soviet Union,Rowing,Mixed,3
+2016,Soviet Union,Shooting,Men,4
+2016,Soviet Union,Fencing,Mixed,6
+2016,China,Shooting,Women,2
+2016,Germany,Wrestling,Mixed,4
+2016,Germany,Gymnastics,Women,1
+2016,Germany,Boxing,Women,2
+2016,Germany,Fencing,Women,1
+2016,Germany,Rowing,Women,3
+2016,Great Britain,Rowing,Mixed,1
+2016,Great Britain,Shooting,Men,1
+2016,Great Britain,Athletics,Mixed,3
+2016,Great Britain,Gymnastics,Mixed,3
+2016,Great Britain,Fencing,Women,1
+2016,France,Shooting,Women,4
+2016,France,Weightlifting,Women,5
+2016,France,Swimming,Men,5
+2016,France,Fencing,Women,2
+2016,France,Athletics,Mixed,2
+2016,Australia,Athletics,Men,1
+2016,Australia,Swimming,Men,2
+2016,Japan,Cycling,Mixed,3
+2016,Japan,Swimming,Mixed,3
+2016,Japan,Weightlifting,Men,3
+2016,Japan,Athletics,Mixed,2
+2016,Japan,Fencing,Women,2
+2016,Italy,Cycling,Mixed,2
+2016,Italy,Fencing,Men,1
+2016,Italy,Boxing,Mixed,3
+2016,Italy,Swimming,Mixed,1
+2016,Italy,Athletics,Men,2
+2016,Canada,Shooting,Men,4
+2016,Canada,Weightlifting,Mixed,3
+2016,Canada,Swimming,Women,2
+2016,Canada,Rowing,Men,3
+2016,Canada,Boxing,Men,1
+2016,Kenya,Rowing,Mixed,2
+2016,Kenya,Swimming,Women,2
+2016,Kenya,Gymnastics,Women,1
+2016,Kenya,Fencing,Mixed,3
+2016,Kenya,Cycling,Women,2
+2016,Russia,Rowing,Mixed,1
+2016,Russia,Boxing,Mixed,2
+2016,Russia,Cycling,Mixed,3
+2016,Russia,Fencing,Men,1
+2016,Netherlands,Gymnastics,Women,2
+2016,Netherlands,Rowing,Mixed,2
+2016,Netherlands,Boxing,Women,1
+2016,Netherlands,Athletics,Mixed,1
+2016,Sweden,Shooting,Mixed,2
+2016,Sweden,Weightlifting,Men,1
+2016,Sweden,Boxing,Men,2
+2016,Spain,Gymnastics,Mixed,1
+2016,Spain,Swimming,Mixed,1
+2016,Spain,Rowing,Women,1
+2017,USA,Athletics,Mixed,1
+2017,USA,Rowing,Women,1
+2017,USA,Gymnastics,Mixed,1
+2017,Soviet Union,Cycling,Women,3
+2017,Soviet Union,Swimming,Women,2
+2017,Soviet Union,Gymnastics,Mixed,4
+2017,Soviet Union,Wrestling,Men,4
+2017,China,Fencing,Women,6
+2017,China,Gymnastics,Women,1
+2017,China,Weightlifting,Women,3
+2017,China,Swimming,Mixed,2
+2017,China,Rowing,Women,3
+2017,Germany,Weightlifting,Mixed,4
+2017,Germany,Shooting,Mixed,4
+2017,Germany,Swimming,Mixed,1
+2017,Germany,Cycling,Women,4
+2017,Germany,Boxing,Men,2
+2017,Great Britain,Boxing,Men,3
+2017,Great Britain,Shooting,Men,2
+2017,Great Britain,Wrestling,Women,3
+2017,Great Britain,Swimming,Men,3
+2017,Great Britain,Cycling,Women,4
+2017,France,Athletics,Men,1
+2017,France,Shooting,Mixed,2
+2017,Australia,Weightlifting,Mixed,1
+2017,Australia,Gymnastics,Mixed,1
+2017,Australia,Boxing,Women,1
+2017,Japan,Rowing,Women,5
+2017,Japan,Athletics,Mixed,5
+2017,Japan,Shooting,Mixed,7
+2017,Japan,Boxing,Men,2
+2017,Italy,Weightlifting,Women,4
+2017,Italy,Gymnastics,Mixed,4
+2017,Italy,Cycling,Men,4
+2017,Italy,Athletics,Women,2
+2017,Italy,Swimming,Mixed,4
+2017,Canada,Swimming,Women,2
+2017,Canada,Fencing,Men,6
+2017,Canada,Weightlifting,Women,2
+2017,Canada,Boxing,Women,5
+2017,Canada,Shooting,Mixed,4
+2017,Kenya,Gymnastics,Women,2
+2017,Kenya,Cycling,Men,1
+2017,Kenya,Athletics,Men,3
+2017,Kenya,Rowing,Women,1
+2017,Kenya,Shooting,Women,3
+2017,Russia,Boxing,Women,1
+2017,Russia,Gymnastics,Mixed,2
+2017,Russia,Athletics,Mixed,1
+2017,Russia,Cycling,Mixed,2
+2017,Netherlands,Gymnastics,Men,2
+2017,Sweden,Shooting,Mixed,1
+2017,Sweden,Athletics,Men,1
+2017,Sweden,Gymnastics,Men,1
+2017,Sweden,Wrestling,Mixed,1
+2017,Spain,Rowing,Women,1
+2017,Spain,Cycling,Mixed,2
+2017,Spain,Gymnastics,Men,2
+2018,USA,Weightlifting,Women,3
+2018,USA,Swimming,Mixed,1
+2018,Soviet Union,Cycling,Women,10
+2018,Soviet Union,Fencing,Women,1
+2018,Soviet Union,Swimming,Men,2
+2018,Soviet Union,Boxing,Mixed,2
+2018,Soviet Union,Wrestling,Women,3
+2018,China,Rowing,Men,1
+2018,China,Swimming,Mixed,1
+2018,China,Wrestling,Women,3
+2018,China,Weightlifting,Mixed,1
+2018,China,Gymnastics,Mixed,2
+2018,Germany,Gymnastics,Men,7
+2018,Germany,Rowing,Mixed,8
+2018,Germany,Shooting,Women,1
+2018,Germany,Fencing,Women,3
+2018,Germany,Wrestling,Men,6
+2018,Great Britain,Wrestling,Women,1
+2018,Great Britain,Boxing,Men,1
+2018,France,Weightlifting,Mixed,2
+2018,France,Wrestling,Women,1
+2018,France,Boxing,Men,1
+2018,France,Athletics,Women,2
+2018,France,Rowing,Mixed,1
+2018,Australia,Shooting,Mixed,1
+2018,Australia,Swimming,Mixed,2
+2018,Australia,Rowing,Women,1
+2018,Japan,Shooting,Mixed,1
+2018,Japan,Cycling,Women,1
+2018,Italy,Swimming,Men,2
+2018,Italy,Boxing,Mixed,1
+2018,Canada,Swimming,Women,2
+2018,Canada,Gymnastics,Women,1
+2018,Canada,Fencing,Men,3
+2018,Kenya,Swimming,Women,3
+2018,Kenya,Fencing,Men,2
+2018,Kenya,Boxing,Mixed,2
+2018,Russia,Athletics,Mixed,1
+2018,Russia,Wrestling,Women,2
+2018,Russia,Swimming,Men,1
+2018,Netherlands,Swimming,Women,3
+2018,Netherlands,Cycling,Women,1
+2018,Netherlands,Boxing,Women,2
+2018,Netherlands,Weightlifting,Women,4
+2018,Netherlands,Rowing,Mixed,3
+2018,Sweden,Wrestling,Women,2
+2018,Sweden,Shooting,Men,1
+2018,Sweden,Rowing,Men,2
+2018,Spain,Athletics,Mixed,1
+2018,Spain,Cycling,Men,1
+2018,Spain,Boxing,Mixed,1
+2018,Spain,Shooting,Men,3
+2019,USA,Weightlifting,Men,4
+2019,USA,Fencing,Mixed,6
+2019,USA,Gymnastics,Mixed,7
+2019,USA,Swimming,Men,3
+2019,Soviet Union,Boxing,Men,3
+2019,Soviet Union,Cycling,Men,4
+2019,Soviet Union,Fencing,Men,7
+2019,Soviet Union,Swimming,Women,2
+2019,China,Fencing,Men,6
+2019,China,Weightlifting,Women,3
+2019,China,Swimming,Women,7
+2019,China,Wrestling,Mixed,2
+2019,Germany,Gymnastics,Mixed,1
+2019,Germany,Boxing,Men,9
+2019,Germany,Shooting,Women,3
+2019,Germany,Weightlifting,Men,4
+2019,Germany,Swimming,Women,7
+2019,France,Weightlifting,Men,5
+2019,France,Swimming,Men,1
+2019,France,Athletics,Mixed,4
+2019,France,Rowing,Men,6
+2019,Australia,Fencing,Men,1
+2019,Australia,Swimming,Men,4
+2019,Australia,Gymnastics,Mixed,1
+2019,Australia,Boxing,Men,2
+2019,Australia,Rowing,Women,3
+2019,Japan,Boxing,Men,1
+2019,Japan,Cycling,Mixed,2
+2019,Japan,Fencing,Mixed,1
+2019,Italy,Weightlifting,Men,2
+2019,Italy,Boxing,Mixed,2
+2019,Canada,Gymnastics,Women,1
+2019,Canada,Shooting,Mixed,2
+2019,Canada,Wrestling,Men,1
+2019,Kenya,Cycling,Mixed,1
+2019,Kenya,Swimming,Mixed,2
+2019,Kenya,Boxing,Women,1
+2019,Russia,Swimming,Mixed,2
+2019,Russia,Wrestling,Men,1
+2019,Russia,Athletics,Mixed,2
+2019,Netherlands,Rowing,Men,1
+2019,Netherlands,Cycling,Men,3
+2019,Netherlands,Boxing,Men,1
+2019,Sweden,Swimming,Men,1
+2019,Sweden,Weightlifting,Women,1
+2019,Sweden,Rowing,Men,1
+2019,Spain,Cycling,Women,2
+2019,Spain,Boxing,Men,1
+2019,Spain,Gymnastics,Mixed,2
+2019,Spain,Fencing,Men,2
+2020,USA,Boxing,Women,1
+2020,USA,Fencing,Mixed,3
+2020,USA,Swimming,Men,3
+2020,USA,Wrestling,Mixed,2
+2020,Soviet Union,Boxing,Men,4
+2020,Soviet Union,Swimming,Men,2
+2020,Soviet Union,Cycling,Mixed,5
+2020,Soviet Union,Fencing,Women,2
+2020,Soviet Union,Weightlifting,Women,4
+2020,China,Cycling,Mixed,1
+2020,China,Boxing,Women,2
+2020,China,Fencing,Women,3
+2020,China,Gymnastics,Women,1
+2020,China,Swimming,Men,2
+2020,Germany,Athletics,Women,3
+2020,Germany,Weightlifting,Mixed,7
+2020,Germany,Shooting,Women,3
+2020,Germany,Wrestling,Men,3
+2020,Great Britain,Fencing,Mixed,3
+2020,Great Britain,Boxing,Women,2
+2020,Great Britain,Athletics,Men,2
+2020,Great Britain,Wrestling,Women,2
+2020,Great Britain,Shooting,Men,2
+2020,France,Wrestling,Mixed,1
+2020,France,Weightlifting,Women,3
+2020,France,Cycling,Men,2
+2020,Australia,Shooting,Women,2
+2020,Australia,Fencing,Mixed,1
+2020,Australia,Boxing,Mixed,2
+2020,Australia,Weightlifting,Women,5
+2020,Australia,Swimming,Women,3
+2020,Japan,Shooting,Women,2
+2020,Japan,Fencing,Men,1
+2020,Japan,Cycling,Mixed,2
+2020,Italy,Weightlifting,Men,1
+2020,Italy,Swimming,Women,1
+2020,Italy,Boxing,Mixed,2
+2020,Italy,Shooting,Women,2
+2020,Canada,Athletics,Women,3
+2020,Canada,Fencing,Men,1
+2020,Canada,Cycling,Mixed,2
+2020,Canada,Gymnastics,Mixed,1
+2020,Kenya,Fencing,Men,1
+2020,Kenya,Wrestling,Women,1
+2020,Kenya,Swimming,Mixed,7
+2020,Russia,Wrestling,Women,1
+2020,Russia,Cycling,Mixed,1
+2020,Russia,Rowing,Men,2
+2020,Russia,Gymnastics,Women,1
+2020,Netherlands,Boxing,Women,2
+2020,Sweden,Athletics,Men,2
+2020,Sweden,Fencing,Women,4
+2020,Sweden,Wrestling,Mixed,5
+2020,Sweden,Boxing,Mixed,2
+2020,Sweden,Rowing,Women,5
+2020,Spain,Shooting,Men,2
+2020,Spain,Athletics,Men,3
+2020,Spain,Gymnastics,Men,2
+2020,Spain,Wrestling,Women,7
+2020,Spain,Swimming,Women,7

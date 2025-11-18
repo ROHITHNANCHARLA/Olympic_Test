@@ -1,0 +1,48 @@
+{% extends 'layout.html' %}
+{% block body %}
+<div class="container mt-4">
+  <h2>🏅 SQL Explorer</h2>
+
+  <h4 class="mt-4">Top 20 Countries by Total Medals</h4>
+  {% if df1 %}
+  <table class="table table-striped">
+    <thead><tr><th>Country</th><th>Total Medals</th></tr></thead>
+    <tbody>
+      {% for row in df1 %}
+      <tr><td>{{ row.country }}</td><td>{{ row.total_medals }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No data available.</p>
+  {% endif %}
+
+  <h4 class="mt-4">Medals by Year</h4>
+  {% if df2 %}
+  <table class="table table-striped">
+    <thead><tr><th>Year</th><th>Total Medals</th></tr></thead>
+    <tbody>
+      {% for row in df2 %}
+      <tr><td>{{ row.year }}</td><td>{{ row.total_medals }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No data available.</p>
+  {% endif %}
+
+  <h4 class="mt-4">Top Sports by Medals</h4>
+  {% if df3 %}
+  <table class="table table-striped">
+    <thead><tr><th>Sport</th><th>Medals</th></tr></thead>
+    <tbody>
+      {% for row in df3 %}
+      <tr><td>{{ row.sport }}</td><td>{{ row.medals }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No data available.</p>
+  {% endif %}
+</div>
+{% endblock %}

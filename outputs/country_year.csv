@@ -1,0 +1,662 @@
+country,year,medal_count
+Australia,1976,7
+Australia,1977,3
+Australia,1978,10
+Australia,1979,2
+Australia,1980,4
+Australia,1981,4
+Australia,1982,12
+Australia,1983,16
+Australia,1984,5
+Australia,1985,3
+Australia,1986,9
+Australia,1987,2
+Australia,1988,4
+Australia,1989,3
+Australia,1990,14
+Australia,1991,10
+Australia,1992,6
+Australia,1993,14
+Australia,1994,25
+Australia,1995,12
+Australia,1996,7
+Australia,1998,9
+Australia,1999,22
+Australia,2000,15
+Australia,2001,6
+Australia,2002,4
+Australia,2003,12
+Australia,2004,19
+Australia,2006,1
+Australia,2007,2
+Australia,2008,15
+Australia,2009,15
+Australia,2010,4
+Australia,2011,3
+Australia,2012,3
+Australia,2013,6
+Australia,2014,2
+Australia,2015,4
+Australia,2016,3
+Australia,2017,3
+Australia,2018,4
+Australia,2019,11
+Australia,2020,13
+Canada,1976,2
+Canada,1977,3
+Canada,1978,8
+Canada,1979,16
+Canada,1980,11
+Canada,1981,1
+Canada,1982,4
+Canada,1983,7
+Canada,1984,5
+Canada,1985,5
+Canada,1986,11
+Canada,1987,2
+Canada,1988,12
+Canada,1989,2
+Canada,1990,6
+Canada,1991,5
+Canada,1992,4
+Canada,1993,8
+Canada,1994,20
+Canada,1995,3
+Canada,1996,4
+Canada,1997,13
+Canada,1998,19
+Canada,1999,8
+Canada,2000,1
+Canada,2001,4
+Canada,2002,5
+Canada,2003,2
+Canada,2004,11
+Canada,2005,3
+Canada,2006,4
+Canada,2007,13
+Canada,2008,7
+Canada,2009,13
+Canada,2010,6
+Canada,2011,12
+Canada,2012,13
+Canada,2013,20
+Canada,2014,5
+Canada,2015,3
+Canada,2016,13
+Canada,2017,19
+Canada,2018,6
+Canada,2019,4
+Canada,2020,7
+China,1976,16
+China,1977,36
+China,1978,16
+China,1979,40
+China,1980,21
+China,1981,5
+China,1982,11
+China,1983,16
+China,1984,9
+China,1985,15
+China,1986,5
+China,1987,9
+China,1988,21
+China,1989,19
+China,1990,1
+China,1991,21
+China,1992,12
+China,1993,26
+China,1994,23
+China,1995,17
+China,1996,17
+China,1997,10
+China,1998,22
+China,1999,9
+China,2000,25
+China,2001,17
+China,2002,29
+China,2003,28
+China,2004,4
+China,2005,18
+China,2006,2
+China,2007,17
+China,2008,10
+China,2009,16
+China,2010,10
+China,2011,29
+China,2012,16
+China,2013,25
+China,2014,24
+China,2015,11
+China,2016,2
+China,2017,15
+China,2018,8
+China,2019,18
+China,2020,9
+France,1976,6
+France,1977,8
+France,1978,2
+France,1979,3
+France,1980,6
+France,1982,4
+France,1983,10
+France,1984,3
+France,1985,5
+France,1986,7
+France,1987,7
+France,1988,3
+France,1989,5
+France,1990,24
+France,1991,6
+France,1992,4
+France,1993,11
+France,1994,19
+France,1995,8
+France,1996,9
+France,1997,20
+France,1998,21
+France,1999,2
+France,2000,1
+France,2001,5
+France,2002,7
+France,2003,12
+France,2004,13
+France,2005,9
+France,2006,10
+France,2007,1
+France,2008,14
+France,2009,8
+France,2010,11
+France,2011,4
+France,2012,8
+France,2013,13
+France,2014,9
+France,2015,18
+France,2016,18
+France,2017,3
+France,2018,7
+France,2019,16
+France,2020,6
+Germany,1976,32
+Germany,1977,29
+Germany,1978,4
+Germany,1979,31
+Germany,1980,19
+Germany,1981,39
+Germany,1983,20
+Germany,1984,10
+Germany,1985,11
+Germany,1986,13
+Germany,1987,18
+Germany,1988,12
+Germany,1989,13
+Germany,1990,16
+Germany,1991,14
+Germany,1992,15
+Germany,1993,4
+Germany,1994,18
+Germany,1995,13
+Germany,1996,28
+Germany,1997,19
+Germany,1998,18
+Germany,1999,15
+Germany,2000,19
+Germany,2001,5
+Germany,2002,27
+Germany,2003,9
+Germany,2004,10
+Germany,2005,27
+Germany,2006,27
+Germany,2007,13
+Germany,2008,10
+Germany,2009,4
+Germany,2010,24
+Germany,2011,15
+Germany,2012,2
+Germany,2013,11
+Germany,2014,13
+Germany,2015,8
+Germany,2016,11
+Germany,2017,15
+Germany,2018,25
+Germany,2019,24
+Germany,2020,16
+Great Britain,1976,7
+Great Britain,1977,9
+Great Britain,1978,17
+Great Britain,1979,22
+Great Britain,1980,5
+Great Britain,1981,7
+Great Britain,1982,9
+Great Britain,1983,7
+Great Britain,1984,17
+Great Britain,1985,13
+Great Britain,1986,2
+Great Britain,1988,4
+Great Britain,1989,14
+Great Britain,1990,2
+Great Britain,1992,7
+Great Britain,1993,15
+Great Britain,1994,10
+Great Britain,1995,9
+Great Britain,1996,2
+Great Britain,1997,24
+Great Britain,1998,4
+Great Britain,1999,4
+Great Britain,2000,8
+Great Britain,2001,12
+Great Britain,2002,7
+Great Britain,2003,3
+Great Britain,2004,2
+Great Britain,2005,7
+Great Britain,2006,5
+Great Britain,2007,1
+Great Britain,2008,21
+Great Britain,2009,6
+Great Britain,2010,6
+Great Britain,2011,17
+Great Britain,2012,4
+Great Britain,2013,2
+Great Britain,2014,7
+Great Britain,2015,7
+Great Britain,2016,9
+Great Britain,2017,15
+Great Britain,2018,2
+Great Britain,2020,11
+Italy,1976,21
+Italy,1978,17
+Italy,1979,7
+Italy,1980,2
+Italy,1981,6
+Italy,1982,19
+Italy,1983,5
+Italy,1984,8
+Italy,1985,15
+Italy,1986,12
+Italy,1987,4
+Italy,1988,21
+Italy,1989,9
+Italy,1990,1
+Italy,1991,4
+Italy,1992,2
+Italy,1993,8
+Italy,1994,2
+Italy,1995,18
+Italy,1996,4
+Italy,1998,11
+Italy,1999,1
+Italy,2000,1
+Italy,2001,9
+Italy,2002,4
+Italy,2003,11
+Italy,2004,6
+Italy,2006,17
+Italy,2007,1
+Italy,2008,2
+Italy,2009,2
+Italy,2010,4
+Italy,2011,13
+Italy,2012,10
+Italy,2013,7
+Italy,2014,8
+Italy,2015,15
+Italy,2016,9
+Italy,2017,18
+Italy,2018,3
+Italy,2019,4
+Italy,2020,6
+Japan,1976,32
+Japan,1977,9
+Japan,1978,4
+Japan,1979,10
+Japan,1980,3
+Japan,1981,4
+Japan,1982,2
+Japan,1983,23
+Japan,1984,2
+Japan,1985,8
+Japan,1986,5
+Japan,1987,3
+Japan,1988,1
+Japan,1989,1
+Japan,1990,4
+Japan,1991,4
+Japan,1992,9
+Japan,1993,7
+Japan,1994,7
+Japan,1995,6
+Japan,1996,5
+Japan,1997,5
+Japan,1998,19
+Japan,1999,9
+Japan,2000,15
+Japan,2001,5
+Japan,2002,2
+Japan,2003,18
+Japan,2004,11
+Japan,2005,4
+Japan,2006,2
+Japan,2007,23
+Japan,2008,20
+Japan,2009,16
+Japan,2010,1
+Japan,2011,10
+Japan,2012,12
+Japan,2013,9
+Japan,2014,2
+Japan,2015,4
+Japan,2016,13
+Japan,2017,19
+Japan,2018,2
+Japan,2019,4
+Japan,2020,5
+Kenya,1976,6
+Kenya,1977,7
+Kenya,1978,2
+Kenya,1979,12
+Kenya,1980,9
+Kenya,1981,4
+Kenya,1982,12
+Kenya,1983,1
+Kenya,1984,6
+Kenya,1985,5
+Kenya,1986,2
+Kenya,1987,13
+Kenya,1988,11
+Kenya,1989,10
+Kenya,1990,15
+Kenya,1991,3
+Kenya,1992,2
+Kenya,1993,8
+Kenya,1994,7
+Kenya,1995,3
+Kenya,1996,4
+Kenya,1997,5
+Kenya,1998,3
+Kenya,1999,11
+Kenya,2000,3
+Kenya,2001,2
+Kenya,2002,7
+Kenya,2003,1
+Kenya,2004,3
+Kenya,2005,1
+Kenya,2006,9
+Kenya,2007,4
+Kenya,2008,10
+Kenya,2009,8
+Kenya,2010,6
+Kenya,2011,8
+Kenya,2012,5
+Kenya,2013,7
+Kenya,2014,5
+Kenya,2015,8
+Kenya,2016,10
+Kenya,2017,10
+Kenya,2018,7
+Kenya,2019,4
+Kenya,2020,9
+Netherlands,1977,8
+Netherlands,1978,15
+Netherlands,1979,9
+Netherlands,1980,11
+Netherlands,1981,5
+Netherlands,1982,4
+Netherlands,1983,4
+Netherlands,1984,20
+Netherlands,1985,4
+Netherlands,1986,2
+Netherlands,1987,9
+Netherlands,1988,9
+Netherlands,1989,8
+Netherlands,1990,4
+Netherlands,1991,7
+Netherlands,1992,6
+Netherlands,1993,14
+Netherlands,1994,8
+Netherlands,1995,8
+Netherlands,1996,5
+Netherlands,1997,4
+Netherlands,1998,17
+Netherlands,1999,3
+Netherlands,2000,2
+Netherlands,2001,1
+Netherlands,2002,7
+Netherlands,2003,6
+Netherlands,2004,13
+Netherlands,2005,8
+Netherlands,2006,4
+Netherlands,2007,23
+Netherlands,2008,15
+Netherlands,2009,13
+Netherlands,2010,5
+Netherlands,2011,4
+Netherlands,2013,13
+Netherlands,2014,11
+Netherlands,2015,2
+Netherlands,2016,6
+Netherlands,2017,2
+Netherlands,2018,13
+Netherlands,2019,5
+Netherlands,2020,2
+Russia,1976,2
+Russia,1977,4
+Russia,1978,5
+Russia,1979,5
+Russia,1980,3
+Russia,1981,3
+Russia,1982,9
+Russia,1983,6
+Russia,1984,22
+Russia,1985,16
+Russia,1986,11
+Russia,1987,14
+Russia,1988,8
+Russia,1990,13
+Russia,1991,6
+Russia,1992,6
+Russia,1993,5
+Russia,1994,11
+Russia,1995,9
+Russia,1996,10
+Russia,1997,7
+Russia,1998,3
+Russia,1999,5
+Russia,2000,5
+Russia,2001,11
+Russia,2002,2
+Russia,2003,19
+Russia,2004,6
+Russia,2005,21
+Russia,2006,5
+Russia,2007,2
+Russia,2008,11
+Russia,2009,10
+Russia,2010,2
+Russia,2011,7
+Russia,2012,5
+Russia,2013,1
+Russia,2014,1
+Russia,2015,2
+Russia,2016,7
+Russia,2017,6
+Russia,2018,4
+Russia,2019,5
+Russia,2020,5
+Soviet Union,1976,11
+Soviet Union,1977,8
+Soviet Union,1978,20
+Soviet Union,1979,7
+Soviet Union,1980,11
+Soviet Union,1981,21
+Soviet Union,1982,13
+Soviet Union,1983,19
+Soviet Union,1984,22
+Soviet Union,1985,19
+Soviet Union,1986,7
+Soviet Union,1987,11
+Soviet Union,1988,19
+Soviet Union,1989,5
+Soviet Union,1990,12
+Soviet Union,1991,35
+Soviet Union,1992,7
+Soviet Union,1993,7
+Soviet Union,1994,13
+Soviet Union,1995,16
+Soviet Union,1996,24
+Soviet Union,1997,12
+Soviet Union,1998,7
+Soviet Union,1999,10
+Soviet Union,2000,10
+Soviet Union,2001,11
+Soviet Union,2002,45
+Soviet Union,2003,12
+Soviet Union,2004,26
+Soviet Union,2005,17
+Soviet Union,2006,15
+Soviet Union,2007,39
+Soviet Union,2008,13
+Soviet Union,2009,12
+Soviet Union,2010,9
+Soviet Union,2011,1
+Soviet Union,2012,25
+Soviet Union,2013,31
+Soviet Union,2014,22
+Soviet Union,2015,29
+Soviet Union,2016,15
+Soviet Union,2017,13
+Soviet Union,2018,18
+Soviet Union,2019,16
+Soviet Union,2020,17
+Spain,1976,7
+Spain,1977,2
+Spain,1978,6
+Spain,1979,15
+Spain,1980,17
+Spain,1981,4
+Spain,1982,1
+Spain,1983,5
+Spain,1984,14
+Spain,1985,4
+Spain,1986,6
+Spain,1987,11
+Spain,1989,7
+Spain,1990,7
+Spain,1991,4
+Spain,1992,3
+Spain,1993,17
+Spain,1994,6
+Spain,1995,6
+Spain,1996,7
+Spain,1997,11
+Spain,1998,2
+Spain,1999,6
+Spain,2000,9
+Spain,2001,2
+Spain,2002,4
+Spain,2003,2
+Spain,2004,13
+Spain,2005,12
+Spain,2006,3
+Spain,2007,17
+Spain,2008,3
+Spain,2009,7
+Spain,2010,2
+Spain,2011,6
+Spain,2012,7
+Spain,2013,14
+Spain,2014,2
+Spain,2015,16
+Spain,2016,3
+Spain,2017,5
+Spain,2018,6
+Spain,2019,7
+Spain,2020,21
+Sweden,1976,11
+Sweden,1977,6
+Sweden,1978,2
+Sweden,1979,12
+Sweden,1980,8
+Sweden,1981,3
+Sweden,1982,6
+Sweden,1983,9
+Sweden,1984,1
+Sweden,1985,8
+Sweden,1986,5
+Sweden,1987,7
+Sweden,1988,3
+Sweden,1989,3
+Sweden,1990,24
+Sweden,1991,5
+Sweden,1992,5
+Sweden,1993,12
+Sweden,1994,4
+Sweden,1995,5
+Sweden,1996,9
+Sweden,1997,12
+Sweden,1998,6
+Sweden,1999,10
+Sweden,2000,3
+Sweden,2001,6
+Sweden,2002,4
+Sweden,2003,6
+Sweden,2004,6
+Sweden,2005,5
+Sweden,2006,3
+Sweden,2007,14
+Sweden,2008,4
+Sweden,2009,3
+Sweden,2010,5
+Sweden,2011,3
+Sweden,2012,11
+Sweden,2013,9
+Sweden,2014,21
+Sweden,2015,8
+Sweden,2016,5
+Sweden,2017,4
+Sweden,2018,5
+Sweden,2019,3
+Sweden,2020,18
+USA,1976,16
+USA,1977,3
+USA,1978,15
+USA,1979,29
+USA,1980,12
+USA,1981,19
+USA,1982,17
+USA,1983,28
+USA,1984,26
+USA,1985,11
+USA,1986,1
+USA,1987,9
+USA,1988,15
+USA,1989,20
+USA,1990,28
+USA,1991,43
+USA,1992,24
+USA,1993,6
+USA,1994,2
+USA,1995,19
+USA,1996,28
+USA,1997,19
+USA,1998,24
+USA,1999,5
+USA,2000,8
+USA,2001,14
+USA,2002,12
+USA,2003,5
+USA,2004,8
+USA,2005,17
+USA,2006,8
+USA,2007,14
+USA,2008,25
+USA,2009,14
+USA,2010,14
+USA,2011,7
+USA,2012,20
+USA,2013,15
+USA,2014,19
+USA,2015,21
+USA,2016,8
+USA,2017,3
+USA,2018,4
+USA,2019,20
+USA,2020,9

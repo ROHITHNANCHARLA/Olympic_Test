@@ -1,0 +1,1 @@
+{% extends 'layout.html' %}{% block body %}<section class='card'><h2>Overview</h2><p>Total rows: <strong>{{ total }}</strong></p></section><section class='grid'>{% for c in charts %}<div class='card'><img src='{{ url_for('static', filename=c) }}' style='width:100%'></div>{% endfor %}</section>{% endblock %}

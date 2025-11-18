@@ -1,0 +1,69 @@
+{% extends 'layout.html' %}
+{% block body %}
+<div class="card p-4">
+  <h3 class="mb-3">🏅 Saved Predictions</h3>
+  <p>
+    <a class="btn btn-success" href="/download_predictions">⬇ Download All as CSV</a>
+  </p>
+
+  {% if records %}
+    <div class="table-responsive mt-3">
+      <table class="table table-bordered table-striped">
+        <thead class="table-warning">
+          <tr>
+            <th>ID</th>
+            <th>Time</th>
+            <th>Country</th>
+            <th>Year</th>
+            <th>Sport</th>
+            <th>Gender</th>
+            <th>Predicted Medal Count</th>
+          </tr>
+        </thead>
+        <tbody>
+        {% for r in records %}
+          <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.timestamp }}</td>
+            <td>{{ r.country }}</td>
+            <td>{{ r.year }}</td>
+            <td>{{ r.sport }}</td>
+            <td>{{ r.gender }}</td>
+            <td>{{ r.predicted_medal_count }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p>No saved predictions yet.</p>
+  {% endif %}
+
+  <hr class="my-4">
+
+  <h4 class="mt-4">📊 Latest Charts by Country</h4>
+
+  {% if chart_groups %}
+    {% for country, imgs in chart_groups.items() %}
+      <div class="mt-4">
+        <h5 class="text-primary mb-2">🌍 {{ country }}</h5>
+        <div class="row">
+          {% for img in imgs %}
+          <div class="col-md-4 mb-3">
+            <div class="card shadow-sm">
+              <img src="{{ url_for('outputs', filename=img.replace('\\', '/').split('/')[-1]) }}" 
+                   class="card-img-top rounded" alt="{{ country }}">
+              <div class="card-body text-center p-2">
+                <small class="text-muted">{{ img.split('_')[-1].split('.')[0] | capitalize }}</small>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>No charts generated yet.</p>
+  {% endif %}
+</div>
+{% endblock %}
